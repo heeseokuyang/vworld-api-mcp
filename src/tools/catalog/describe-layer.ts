@@ -23,12 +23,27 @@ interface SchemaField {
 
 function parseFields(xml: string): SchemaField[] {
   const fields: SchemaField[] = [];
-  const elementRe = /<(?:xsd:)?element\s+name="([^"]+)"\s+type="([^"]+)"/g;
+  // Match <xsd:element>, <xs:element>, or <element> tags that have both name and type attrs
+  // in any order and with any other attributes between them (e.g. maxOccurs, minOccurs, nillable).
+  const tagRe = /<(?:[a-z]+:)?element\b([^>]*\/?>)/g;
+  const attrName = /\bname="([^"]+)"/;
+  const attrType = /\btype="([^"]+)"/;
   let m: RegExpExecArray | null;
-  while ((m = elementRe.exec(xml)) !== null) {
-    fields.push({ name: m[1], type: m[2] });
+  while ((m = tagRe.exec(xml)) !== null) {
+    const attrs = m[1];
+    const nameMatch = attrName.exec(attrs);
+    const typeMatch = attrType.exec(attrs);
+    if (nameMatch && typeMatch) {
+      fields.push({ name: nameMatch[1], type: typeMatch[1] });
+    }
   }
-  return fields;
+  // De-duplicate by name (keep first occurrence)
+  const seen = new Set<string>();
+  return fields.filter((f) => {
+    if (seen.has(f.name)) return false;
+    seen.add(f.name);
+    return true;
+  });
 }
 
 export const describeLayerTool: ToolDefinition = {

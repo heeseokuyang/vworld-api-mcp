@@ -61,8 +61,8 @@ describe.skipIf(skipAll)("Live v-world API integration", () => {
     ) as { name: string; fields: Array<{ name: string }> };
     // name 은 정규화된 WFS typename 이어야 함
     expect(r.name).toBe("lt_c_adsido");
-    // fields 는 배열이어야 함 (API가 스키마를 반환하지 않을 수도 있으므로 길이는 체크하지 않음)
-    expect(Array.isArray(r.fields)).toBe(true);
+    // fields 는 하나 이상의 스키마 필드를 포함해야 함
+    expect(r.fields.length).toBeGreaterThan(0);
   }, 15000);
 
   // 6. query_features (WFS-only path) — 시도 경계 1개

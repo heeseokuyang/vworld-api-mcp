@@ -1,0 +1,25 @@
+# 환경변수 / 시크릿
+.env
+.env.local
+.env.*.local
+*.key
+.vworld-key.local
+
+# 빌드 / 의존성 (향후)
+node_modules/
+dist/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 워크스페이스 (분석 산출물)
+_workspace/cache/
+_workspace/*.tmp.*

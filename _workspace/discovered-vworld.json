@@ -1,0 +1,2603 @@
+{
+  "meta": {
+    "generated_at": "2026-05-07T08:03:40.601Z",
+    "api_key_redacted": "B75BFE...ADF6",
+    "domain": "localhost"
+  },
+  "geocoder": [
+    {
+      "label": "Geocoder.getCoord (도로명)",
+      "url": "https://api.vworld.kr/req/address?service=address&request=GetCoord&version=2.0&crs=EPSG:4326&address=%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EB%8F%84%EC%9B%805%EB%A1%9C%2019&format=json&type=ROAD&key=***",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"address\", \"version\" : \"2.0\", \"operation\" : \"GetCoord\", \"time\" : \"14(ms)\"}, \"status\" : \"OK\", \"input\" : {\"type\" : \"ROAD\", \"address\" : \"세종특별자치시 도움5로 19\"}, \"refined\" : {\"text\" : \"세종특별자치시 도움5로 19 (어진동)\", \"structure\" : {\"level0\" : \"대한민국\", \"level1\" : \"세종특별자치시\", \"level2\" : \"\", \"level3\" : \"어진동\", \"level4L\" : \"도움5로\", \"level4LC\" : \"\", \"level4A\" : \"어진동\", \"level4AC\" : \"3611052300\", \"level5\" : \"19\", \"detail\" : \"\"}}, \"result\" : {\"crs\" : \"EPSG:4326\", \"point\" : {\"x\" : \"127.25",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "address",
+            "version": "2.0",
+            "operation": "GetCoord",
+            "time": "14(ms)"
+          },
+          "status": "OK",
+          "input": {
+            "type": "ROAD",
+            "address": "세종특별자치시 도움5로 19"
+          },
+          "refined": {
+            "text": "세종특별자치시 도움5로 19 (어진동)",
+            "structure": {
+              "level0": "대한민국",
+              "level1": "세종특별자치시",
+              "level2": "",
+              "level3": "어진동",
+              "level4L": "도움5로",
+              "level4LC": "",
+              "level4A": "어진동",
+              "level4AC": "3611052300",
+              "level5": "19",
+              "detail": ""
+            }
+          },
+          "result": {
+            "crs": "EPSG:4326",
+            "point": {
+              "x": "127.259181325",
+              "y": "36.504776042"
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Geocoder.getCoord (지번)",
+      "url": "https://api.vworld.kr/req/address?service=address&request=GetCoord&version=2.0&crs=EPSG:4326&address=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%84%B8%EC%A2%85%EB%A1%9C%201&format=json&type=PARCEL&key=***",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"address\", \"version\" : \"2.0\", \"operation\" : \"GetCoord\", \"time\" : \"18(ms)\"}, \"status\" : \"OK\", \"input\" : {\"type\" : \"PARCEL\", \"address\" : \"서울특별시 종로구 세종로 1\"}, \"refined\" : {\"text\" : \"서울특별시 종로구 세종로 1\", \"structure\" : {\"level0\" : \"대한민국\", \"level1\" : \"서울특별시\", \"level2\" : \"종로구\", \"level3\" : \"\", \"level4L\" : \"세종로\", \"level4LC\" : \"1111011900100010000\", \"level4A\" : \"청운효자동\", \"level4AC\" : \"1111051500\", \"level5\" : \"1\", \"detail\" : \"\"}}, \"result\" : {\"crs\" : \"EPSG:4326\", \"point\" : {",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "address",
+            "version": "2.0",
+            "operation": "GetCoord",
+            "time": "18(ms)"
+          },
+          "status": "OK",
+          "input": {
+            "type": "PARCEL",
+            "address": "서울특별시 종로구 세종로 1"
+          },
+          "refined": {
+            "text": "서울특별시 종로구 세종로 1",
+            "structure": {
+              "level0": "대한민국",
+              "level1": "서울특별시",
+              "level2": "종로구",
+              "level3": "",
+              "level4L": "세종로",
+              "level4LC": "1111011900100010000",
+              "level4A": "청운효자동",
+              "level4AC": "1111051500",
+              "level5": "1",
+              "detail": ""
+            }
+          },
+          "result": {
+            "crs": "EPSG:4326",
+            "point": {
+              "x": "126.97660722174803",
+              "y": "37.586687907143926"
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Geocoder.getAddress (좌표→주소)",
+      "url": "https://api.vworld.kr/req/address?service=address&request=GetAddress&version=2.0&crs=EPSG:4326&point=127.425%2C36.480&format=json&type=BOTH&key=***",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"address\", \"version\" : \"2.0\", \"operation\" : \"GetAddress\", \"time\" : \"11(ms)\"}, \"status\" : \"OK\", \"input\" : {\"point\" : {\"x\" : \"127.425\", \"y\" : \"36.480\"}, \"crs\" : \"EPSG:4326\", \"type\" : \"BOTH\"}, \"result\" : [{\"zipcode\" : \"\", \"type\" : \"parcel\", \"text\" : \"충청북도 청주시 서원구 현도면 시목리 산 80\", \"structure\" : {\"level0\" : \"대한민국\", \"level1\" : \"충청북도\", \"level2\" : \"청주시 서원구\", \"level3\" : \"\", \"level4L\" : \"현도면\", \"level4LC\" : \"4311232027\", \"level4A\" : \"\", \"level4AC\" : \"\", \"level5\" : \"산80임\",",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "address",
+            "version": "2.0",
+            "operation": "GetAddress",
+            "time": "11(ms)"
+          },
+          "status": "OK",
+          "input": {
+            "point": {
+              "x": "127.425",
+              "y": "36.480"
+            },
+            "crs": "EPSG:4326",
+            "type": "BOTH"
+          },
+          "result": [
+            {
+              "zipcode": "",
+              "type": "parcel",
+              "text": "충청북도 청주시 서원구 현도면 시목리 산 80",
+              "structure": {
+                "level0": "대한민국",
+                "level1": "충청북도",
+                "level2": "청주시 서원구",
+                "level3": "",
+                "level4L": "현도면",
+                "level4LC": "4311232027",
+                "level4A": "",
+                "level4AC": "",
+                "level5": "산80임",
+                "detail": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "search": [
+    {
+      "label": "Search.PLACE",
+      "url": "https://api.vworld.kr/req/search?service=search&request=search&version=2.0&type=PLACE&query=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80&format=json&size=3&page=1&key=***",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"search\", \"version\" : \"2.0\", \"operation\" : \"search\", \"time\" : \"13(ms)\"}, \"status\" : \"OK\", \"record\" : {\"total\" : \"52\", \"current\" : \"3\"}, \"page\" : {\"total\" : \"18\", \"current\" : \"1\", \"size\" : \"3\"}, \"result\" : {\"crs\" : \"EPSG:4326\", \"type\" : \"PLACE\", \"items\" : [{\"id\" : \"POI01000000EBH77G\", \"title\" : \"국토교통부\", \"category\" : \"중앙행정기관 > 국토교통부 > 국토교통부\", \"address\" : {\"road\" : \"세종특별자치시  도움6로 11\", \"parcel\" : \"세종특별자치시 어진동 560 대\"}, \"point\" : {\"x\" : \"127.26295276301927\", \"y\" : ",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "search",
+            "version": "2.0",
+            "operation": "search",
+            "time": "13(ms)"
+          },
+          "status": "OK",
+          "record": {
+            "total": "52",
+            "current": "3"
+          },
+          "page": {
+            "total": "18",
+            "current": "1",
+            "size": "3"
+          },
+          "result": {
+            "crs": "EPSG:4326",
+            "type": "PLACE",
+            "items": [
+              {
+                "id": "POI01000000EBH77G",
+                "title": "국토교통부",
+                "category": "중앙행정기관 > 국토교통부 > 국토교통부",
+                "address": {
+                  "road": "세종특별자치시  도움6로 11",
+                  "parcel": "세종특별자치시 어진동 560 대"
+                },
+                "point": {
+                  "x": "127.26295276301927",
+                  "y": "36.50522201378589"
+                }
+              },
+              {
+                "id": "POI01000000K1FZWR",
+                "title": "국토교통부",
+                "category": "기초화학물질제조업 > 기초무기화학물질제조업 > 산업용가스제조업",
+                "address": {
+                  "road": "서울특별시 강서구 하늘길 112",
+                  "parcel": "서울특별시 강서구 공항동  1373-5"
+                },
+                "point": {
+                  "x": "126.80851279988381",
+                  "y": "37.556776202108715"
+                }
+              },
+              {
+                "id": "POI01000000BY1ITH",
+                "title": "국토교통부서울지방국토관리청수원국토관리사무소",
+                "category": "중앙행정기관",
+                "address": {
+                  "road": "경기도 용인시 기흥구 용구대로2291번길 12",
+                  "parcel": "경기도 용인시 기흥구 신갈동 267-1 대"
+                },
+                "point": {
+                  "x": "127.1070475413773",
+                  "y": "37.291265403749584"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "label": "Search.ADDRESS (ROAD)",
+      "url": "https://api.vworld.kr/req/search?service=search&request=search&version=2.0&type=ADDRESS&category=ROAD&query=%EC%84%B8%EC%A2%85%20%EB%8F%84%EC%9B%805%EB%A1%9C%2019&format=json&size=3&page=1&key=***",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"search\", \"version\" : \"2.0\", \"operation\" : \"search\", \"time\" : \"13(ms)\"}, \"status\" : \"OK\", \"record\" : {\"total\" : \"1\", \"current\" : \"1\"}, \"page\" : {\"total\" : \"1\", \"current\" : \"1\", \"size\" : \"3\"}, \"result\" : {\"crs\" : \"EPSG:4326\", \"type\" : \"ADDRESS\", \"items\" : [{\"id\" : \"3611011000105070000\", \"address\" : {\"zipcode\" : \"30114\", \"category\" : \"ROAD\", \"road\" : \"세종특별자치시 도움5로 19 (어진동)\", \"parcel\" : \"어진동 507\", \"bldnm\" : \"\", \"bldnmdc\" : \"\"}, \"point\" : {\"x\" : \"127.259181325\", ",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "search",
+            "version": "2.0",
+            "operation": "search",
+            "time": "13(ms)"
+          },
+          "status": "OK",
+          "record": {
+            "total": "1",
+            "current": "1"
+          },
+          "page": {
+            "total": "1",
+            "current": "1",
+            "size": "3"
+          },
+          "result": {
+            "crs": "EPSG:4326",
+            "type": "ADDRESS",
+            "items": [
+              {
+                "id": "3611011000105070000",
+                "address": {
+                  "zipcode": "30114",
+                  "category": "ROAD",
+                  "road": "세종특별자치시 도움5로 19 (어진동)",
+                  "parcel": "어진동 507",
+                  "bldnm": "",
+                  "bldnmdc": ""
+                },
+                "point": {
+                  "x": "127.259181325",
+                  "y": "36.504776042"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "label": "Search.ADDRESS (PARCEL)",
+      "url": "https://api.vworld.kr/req/search?service=search&request=search&version=2.0&type=ADDRESS&category=PARCEL&query=%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%96%B4%EC%A7%84%EB%8F%99&format=json&size=3&page=1&key=***",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"search\", \"version\" : \"2.0\", \"operation\" : \"search\", \"time\" : \"13(ms)\"}, \"status\" : \"OK\", \"record\" : {\"total\" : \"428\", \"current\" : \"3\"}, \"page\" : {\"total\" : \"143\", \"current\" : \"1\", \"size\" : \"3\"}, \"result\" : {\"crs\" : \"EPSG:4326\", \"type\" : \"ADDRESS\", \"items\" : [{\"id\" : \"3611011000100200013\", \"address\" : {\"zipcode\" : \"\", \"category\" : \"PARCEL\", \"road\" : \"\", \"parcel\" : \"세종특별자치시 어진동 20-13\", \"bldnm\" : \"\"}, \"point\" : {\"x\" : \"127.27723560738283\", \"y\" : \"36.50840889429",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "search",
+            "version": "2.0",
+            "operation": "search",
+            "time": "13(ms)"
+          },
+          "status": "OK",
+          "record": {
+            "total": "428",
+            "current": "3"
+          },
+          "page": {
+            "total": "143",
+            "current": "1",
+            "size": "3"
+          },
+          "result": {
+            "crs": "EPSG:4326",
+            "type": "ADDRESS",
+            "items": [
+              {
+                "id": "3611011000100200013",
+                "address": {
+                  "zipcode": "",
+                  "category": "PARCEL",
+                  "road": "",
+                  "parcel": "세종특별자치시 어진동 20-13",
+                  "bldnm": ""
+                },
+                "point": {
+                  "x": "127.27723560738283",
+                  "y": "36.508408894298206"
+                }
+              },
+              {
+                "id": "3611011000100200002",
+                "address": {
+                  "zipcode": "",
+                  "category": "PARCEL",
+                  "road": "",
+                  "parcel": "세종특별자치시 어진동 20-2",
+                  "bldnm": ""
+                },
+                "point": {
+                  "x": "127.27725018415782",
+                  "y": "36.5089015372137"
+                }
+              },
+              {
+                "id": "3611011000100200020",
+                "address": {
+                  "zipcode": "",
+                  "category": "PARCEL",
+                  "road": "",
+                  "parcel": "세종특별자치시 어진동 20-20",
+                  "bldnm": ""
+                },
+                "point": {
+                  "x": "127.2778504569695",
+                  "y": "36.50919609906248"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "label": "Search.DISTRICT",
+      "url": "https://api.vworld.kr/req/search?service=search&request=search&version=2.0&type=DISTRICT&query=%EC%84%B8%EC%A2%85%EC%8B%9C&format=json&size=3&page=1&key=***",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"search\", \"version\" : \"2.0\", \"operation\" : \"search\", \"time\" : \"0(ms)\"}, \"status\" : \"ERROR\", \"error\" : {\"level\" : \"1\", \"code\" : \"PARAM_REQUIRED\", \"text\" : \"필수 파라미터인 category가 없어서 요청을 처리할수 없습니다.\"}}}",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "search",
+            "version": "2.0",
+            "operation": "search",
+            "time": "0(ms)"
+          },
+          "status": "ERROR",
+          "error": {
+            "level": "1",
+            "code": "PARAM_REQUIRED",
+            "text": "필수 파라미터인 category가 없어서 요청을 처리할수 없습니다."
+          }
+        }
+      }
+    }
+  ],
+  "wfs_capabilities": {
+    "label": "WFS GetCapabilities v2.0.0",
+    "url": "https://api.vworld.kr/req/wfs?key=***&domain=localhost&service=WFS&version=2.0.0&request=GetCapabilities",
+    "status": 200,
+    "ok": true,
+    "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><wfs:WFS_Capabilities xmlns:gml=\"http://www.opengis.net/gml\" xmlns:ogc=\"http://www.opengis.net/ogc\" xmlns:ows=\"http://www.opengis.net/ows\" xmlns:wfs=\"http://www.opengis.net/wfs\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1.0\" xsi:schemaLocation=\"http://schemas.opengis.net/wfs/1.1.0/wfs.xsd\">\n<!-- Service Provider -->\n<ServiceIdentification><Title>WFS</Title><Abstract>VWORLD Web Feature Server</Abstract><Keywords><Keyword>VWORLD</Keyword><Keyword>VWORLD_WFS</Keyword></Keywords><ServiceType>WFS</ServiceType><ServiceTypeVersion>1.1.0</ServiceTypeVersion><Fees>none</Fees><AccessConstraints>none</AccessConstraints></ServiceIdentification>\n<ServiceProvider><ProviderName>Web Feature Server</Prov"
+  },
+  "wfs_typenames": [
+    {
+      "name": "lt_c_aistmac",
+      "title": "접근관제구역",
+      "abstract": "접근관제구역"
+    },
+    {
+      "name": "lt_c_up201",
+      "title": "재해위험지구",
+      "abstract": "재해위험지구"
+    },
+    {
+      "name": "lt_c_lhzone",
+      "title": "사업지구경계도",
+      "abstract": "사업지구경계도"
+    },
+    {
+      "name": "lt_c_aisdngc",
+      "title": "위험구역",
+      "abstract": "위험구역"
+    },
+    {
+      "name": "lt_c_wgisnpdo",
+      "title": "도립자연공원",
+      "abstract": "도립자연공원"
+    },
+    {
+      "name": "lt_c_upisuq153",
+      "title": "도시계획(공간시설)",
+      "abstract": "도시계획(공간시설)"
+    },
+    {
+      "name": "lt_c_landinfobasemap",
+      "title": "LX맵",
+      "abstract": "LX맵"
+    },
+    {
+      "name": "lt_c_wgisiedosi",
+      "title": "첨단산업단지",
+      "abstract": "첨단산업단지"
+    },
+    {
+      "name": "lt_c_desch",
+      "title": "초등학교통학구역",
+      "abstract": "초등학교통학구역"
+    },
+    {
+      "name": "lt_c_a3drivewaysection",
+      "title": "차도구간",
+      "abstract": "차도구간"
+    },
+    {
+      "name": "lt_l_aisvfrpath",
+      "title": "시계비행로",
+      "abstract": "시계비행로"
+    },
+    {
+      "name": "lt_p_aisvfrpath",
+      "title": "시계비행로",
+      "abstract": "시계비행로"
+    },
+    {
+      "name": "lt_p_moctnode",
+      "title": "교통노드",
+      "abstract": "교통노드"
+    },
+    {
+      "name": "lt_c_aisfirc",
+      "title": "비행정보구역",
+      "abstract": "비행정보구역"
+    },
+    {
+      "name": "lt_c_um301",
+      "title": "대기환경규제지역",
+      "abstract": "대기환경규제지역"
+    },
+    {
+      "name": "lt_c_dmsch",
+      "title": "중학교학교군",
+      "abstract": "중학교학교군"
+    },
+    {
+      "name": "lt_c_dgmainbiz",
+      "title": "주요상권",
+      "abstract": "주요상권"
+    },
+    {
+      "name": "lt_l_frstclimb",
+      "title": "등산로",
+      "abstract": "등산로"
+    },
+    {
+      "name": "lt_p_climball",
+      "title": "등산로",
+      "abstract": "등산로"
+    },
+    {
+      "name": "lt_c_uq111",
+      "title": "도시지역",
+      "abstract": "도시지역"
+    },
+    {
+      "name": "lt_c_uq130",
+      "title": "특정용도제한지구",
+      "abstract": "특정용도제한지구"
+    },
+    {
+      "name": "lt_c_adsido",
+      "title": "광역시도",
+      "abstract": "광역시도"
+    },
+    {
+      "name": "lt_p_c1trafficlight",
+      "title": "신호등",
+      "abstract": "신호등"
+    },
+    {
+      "name": "lt_c_upisuq158",
+      "title": "도시계획(환경기초시설)",
+      "abstract": "도시계획(환경기초시설)"
+    },
+    {
+      "name": "lt_p_tradsijang",
+      "title": "전통시장현황",
+      "abstract": "전통시장현황"
+    },
+    {
+      "name": "lt_c_damyoj",
+      "title": "단지시설용지",
+      "abstract": "단지시설용지"
+    },
+    {
+      "name": "lt_c_upisuq151",
+      "title": "도시계획(도로)",
+      "abstract": "도시계획(도로)"
+    },
+    {
+      "name": "lt_c_upisuq152",
+      "title": "도시계획(교통시설)",
+      "abstract": "도시계획(교통시설)"
+    },
+    {
+      "name": "lt_c_wkmbbsn",
+      "title": "대권역",
+      "abstract": "대권역"
+    },
+    {
+      "name": "lt_c_aisfldc",
+      "title": "경량항공기이착륙장",
+      "abstract": "경량항공기이착륙장"
+    },
+    {
+      "name": "lt_c_wgisnpgun",
+      "title": "군립자연공원",
+      "abstract": "군립자연공원"
+    },
+    {
+      "name": "lt_c_uq126",
+      "title": "보호지구",
+      "abstract": "보호지구"
+    },
+    {
+      "name": "lt_c_asitsoildra",
+      "title": "배수등급",
+      "abstract": "배수등급"
+    },
+    {
+      "name": "lt_c_uo601",
+      "title": "관광지",
+      "abstract": "관광지"
+    },
+    {
+      "name": "lt_c_wgispl2abs",
+      "title": "(2차) 보전연안해역",
+      "abstract": "(2차) 보전연안해역"
+    },
+    {
+      "name": "lt_c_uh701",
+      "title": "벤처기업육성지역",
+      "abstract": "벤처기업육성지역"
+    },
+    {
+      "name": "lt_c_ud601",
+      "title": "주거환경개선지구도",
+      "abstract": "주거환경개선지구도"
+    },
+    {
+      "name": "lt_c_eadist",
+      "title": "교육행정구역",
+      "abstract": "교육행정구역"
+    },
+    {
+      "name": "lp_pa_cbnd_bubun",
+      "title": "연속지적도",
+      "abstract": "연속지적도"
+    },
+    {
+      "name": "lp_pa_cbnd_bonbun",
+      "title": "연속지적도",
+      "abstract": "연속지적도"
+    },
+    {
+      "name": "lt_c_uo101",
+      "title": "교육환경보호구역",
+      "abstract": "교육환경보호구역"
+    },
+    {
+      "name": "lt_p_weissitemd",
+      "title": "수질측정망농업용수지점",
+      "abstract": "수질측정망농업용수지점"
+    },
+    {
+      "name": "lt_c_agrixue101",
+      "title": "농업진흥지역도",
+      "abstract": "농업진흥지역도"
+    },
+    {
+      "name": "lt_c_uq114",
+      "title": "자연환경보전지역",
+      "abstract": "자연환경보전지역"
+    },
+    {
+      "name": "lt_c_upisuq156",
+      "title": "도시계획(방재시설)",
+      "abstract": "도시계획(방재시설)"
+    },
+    {
+      "name": "lt_c_aisaltc",
+      "title": "경계구역",
+      "abstract": "경계구역"
+    },
+    {
+      "name": "lt_c_uo501",
+      "title": "전통사찰보존",
+      "abstract": "전통사찰보존"
+    },
+    {
+      "name": "lt_p_smalllibrary",
+      "title": "작은도서관",
+      "abstract": "작은도서관"
+    },
+    {
+      "name": "lt_c_aisctrc",
+      "title": "관제권",
+      "abstract": "관제권"
+    },
+    {
+      "name": "lt_c_um000",
+      "title": "가축사육제한구역",
+      "abstract": "가축사육제한구역"
+    },
+    {
+      "name": "lt_c_uf151",
+      "title": "산림보호구역",
+      "abstract": "산림보호구역"
+    },
+    {
+      "name": "lt_c_uh501",
+      "title": "유통단지",
+      "abstract": "유통단지"
+    },
+    {
+      "name": "lt_l_b2surfacelinemark",
+      "title": "노면선표시",
+      "abstract": "노면선표시"
+    },
+    {
+      "name": "lt_c_fsdifrsts",
+      "title": "산림입지도",
+      "abstract": "산림입지도"
+    },
+    {
+      "name": "lt_p_bycracks",
+      "title": "자전거보관소",
+      "abstract": "자전거보관소"
+    },
+    {
+      "name": "lt_c_agrixue102",
+      "title": "영농여건불리농지도",
+      "abstract": "영농여건불리농지도"
+    },
+    {
+      "name": "lt_l_a2link",
+      "title": "주행경로링크",
+      "abstract": "주행경로링크"
+    },
+    {
+      "name": "lt_c_adsigg",
+      "title": "시군구",
+      "abstract": "시군구"
+    },
+    {
+      "name": "lt_p_weissitema",
+      "title": "수질측정망하천수지점",
+      "abstract": "수질측정망하천수지점"
+    },
+    {
+      "name": "lt_c_upisuq155",
+      "title": "도시계획(공공문화체육시설)",
+      "abstract": "도시계획(공공문화체육시설)"
+    },
+    {
+      "name": "lt_c_um710",
+      "title": "상수원보호",
+      "abstract": "상수원보호"
+    },
+    {
+      "name": "lt_c_aiscatc",
+      "title": "훈련구역",
+      "abstract": "훈련구역"
+    },
+    {
+      "name": "lt_c_b3surfacemark",
+      "title": "노면표시",
+      "abstract": "노면표시"
+    },
+    {
+      "name": "lt_c_a5parkinglot",
+      "title": "주차면",
+      "abstract": "주차면"
+    },
+    {
+      "name": "lt_c_wgisarwet",
+      "title": "습지보호구역",
+      "abstract": "습지보호구역"
+    },
+    {
+      "name": "lt_c_adri",
+      "title": "리",
+      "abstract": "리"
+    },
+    {
+      "name": "lt_c_wgisieilban",
+      "title": "일반산업단지",
+      "abstract": "일반산업단지"
+    },
+    {
+      "name": "lt_c_aisrflc",
+      "title": "공중급유구역",
+      "abstract": "공중급유구역"
+    },
+    {
+      "name": "lt_c_wkmstrm",
+      "title": "하천망",
+      "abstract": "하천망"
+    },
+    {
+      "name": "lt_c_um901",
+      "title": "습지보호지역",
+      "abstract": "습지보호지역"
+    },
+    {
+      "name": "lt_p_mgprtfb",
+      "title": "노인복지시설",
+      "abstract": "노인복지시설"
+    },
+    {
+      "name": "lt_p_mgprtfd",
+      "title": "기타보호시설",
+      "abstract": "기타보호시설"
+    },
+    {
+      "name": "lt_l_gimsec",
+      "title": "전기전도도",
+      "abstract": "전기전도도"
+    },
+    {
+      "name": "lt_c_upisuq159",
+      "title": "도시계획(기타기반시설)",
+      "abstract": "도시계획(기타기반시설)"
+    },
+    {
+      "name": "lt_c_wgispl2use",
+      "title": "(2차) 이용연안해역",
+      "abstract": "(2차) 이용연안해역"
+    },
+    {
+      "name": "lt_c_asitsoildep",
+      "title": "유효토심",
+      "abstract": "유효토심"
+    },
+    {
+      "name": "lt_c_upisuq171",
+      "title": "개발행위허가제한지역",
+      "abstract": "개발행위허가제한지역"
+    },
+    {
+      "name": "lt_p_nsnmssitenm",
+      "title": "국가지명",
+      "abstract": "국가지명"
+    },
+    {
+      "name": "lt_c_uq121",
+      "title": "경관지구",
+      "abstract": "경관지구"
+    },
+    {
+      "name": "lt_c_spbd",
+      "title": "도로명주소건물",
+      "abstract": "도로명주소건물"
+    },
+    {
+      "name": "lt_c_ud610",
+      "title": "국민임대주택",
+      "abstract": "국민임대주택"
+    },
+    {
+      "name": "lt_l_gimslinea",
+      "title": "지질구조선",
+      "abstract": "지질구조선"
+    },
+    {
+      "name": "lt_c_aisresc",
+      "title": "비행제한구역",
+      "abstract": "비행제한구역"
+    },
+    {
+      "name": "lt_c_b1safetysign",
+      "title": "안전표지",
+      "abstract": "안전표지"
+    },
+    {
+      "name": "lt_l_aispath",
+      "title": "항공로",
+      "abstract": "항공로"
+    },
+    {
+      "name": "lt_c_aistemp",
+      "title": "임시비행금지공역",
+      "abstract": "임시비행금지공역"
+    },
+    {
+      "name": "lt_c_uq113",
+      "title": "농림지역",
+      "abstract": "농림지역"
+    },
+    {
+      "name": "lt_l_aisrouteu",
+      "title": "제한고도",
+      "abstract": "제한고도"
+    },
+    {
+      "name": "lt_c_aisatzc",
+      "title": "비행장교통구역",
+      "abstract": "비행장교통구역"
+    },
+    {
+      "name": "lt_c_uq124",
+      "title": "방화지구",
+      "abstract": "방화지구"
+    },
+    {
+      "name": "lt_c_uq141",
+      "title": "국토계획구역",
+      "abstract": "국토계획구역"
+    },
+    {
+      "name": "lt_c_wkmmbsn",
+      "title": "중권역",
+      "abstract": "중권역"
+    },
+    {
+      "name": "lt_c_ademd",
+      "title": "읍면동",
+      "abstract": "읍면동"
+    },
+    {
+      "name": "lt_c_upisuq154",
+      "title": "도시계획(유통공급시설)",
+      "abstract": "도시계획(유통공급시설)"
+    },
+    {
+      "name": "lt_c_uj401",
+      "title": "온천지구",
+      "abstract": "온천지구"
+    },
+    {
+      "name": "lt_c_gimsscs",
+      "title": "토양도",
+      "abstract": "토양도"
+    },
+    {
+      "name": "lt_c_ud620",
+      "title": "보금자리주택",
+      "abstract": "보금자리주택"
+    },
+    {
+      "name": "lt_c_uq162",
+      "title": "도시자연공원구역",
+      "abstract": "도시자연공원구역"
+    },
+    {
+      "name": "lt_c_uf602",
+      "title": "임업 및 산촌 진흥권역",
+      "abstract": "임업 및 산촌 진흥권역"
+    },
+    {
+      "name": "lt_p_utiscctv",
+      "title": "교통CCTV",
+      "abstract": "교통CCTV"
+    },
+    {
+      "name": "lt_c_wgisienong",
+      "title": "농공단지",
+      "abstract": "농공단지"
+    },
+    {
+      "name": "lt_l_c3vehicleprotectionsafety",
+      "title": "차량방호안전시설",
+      "abstract": "차량방호안전시설"
+    },
+    {
+      "name": "lt_c_damdan",
+      "title": "단지경계",
+      "abstract": "단지경계"
+    },
+    {
+      "name": "lt_c_c4speedbump",
+      "title": "과속방지턱",
+      "abstract": "과속방지턱"
+    },
+    {
+      "name": "lt_p_dgmuseumart",
+      "title": "박물관미술관",
+      "abstract": "박물관미술관"
+    },
+    {
+      "name": "lt_c_gimshydro",
+      "title": "수문지질단위",
+      "abstract": "수문지질단위"
+    },
+    {
+      "name": "lt_c_um221",
+      "title": "야생동식물보호",
+      "abstract": "야생동식물보호"
+    },
+    {
+      "name": "lt_c_gimslinea",
+      "title": "지질구조밀도",
+      "abstract": "지질구조밀도"
+    },
+    {
+      "name": "lt_c_gimsstiff",
+      "title": "수질다이어그램",
+      "abstract": "수질다이어그램"
+    },
+    {
+      "name": "lt_c_kfdrssigugrade",
+      "title": "산불위험예측지도",
+      "abstract": "산불위험예측지도"
+    },
+    {
+      "name": "lt_c_up401",
+      "title": "급경사재해예방지역",
+      "abstract": "급경사재해예방지역"
+    },
+    {
+      "name": "lt_l_sprd",
+      "title": "도로명주소도로",
+      "abstract": "도로명주소도로"
+    },
+    {
+      "name": "lt_c_wgispl2con",
+      "title": "(2차) 관리연안해역",
+      "abstract": "(2차) 관리연안해역"
+    },
+    {
+      "name": "lt_c_a4subsidiarysection",
+      "title": "보도구간",
+      "abstract": "보도구간"
+    },
+    {
+      "name": "lt_c_uh402",
+      "title": "자유무역지역지정및운영",
+      "abstract": "자유무역지역지정및운영"
+    },
+    {
+      "name": "lt_c_uo301",
+      "title": "국가유산 지정/보호구역",
+      "abstract": "국가유산 지정/보호구역"
+    },
+    {
+      "name": "lt_c_aisdronezone",
+      "title": "드론시범사업구역",
+      "abstract": "드론시범사업구역"
+    },
+    {
+      "name": "lt_p_c2kilopost",
+      "title": "킬로포스트",
+      "abstract": "킬로포스트"
+    },
+    {
+      "name": "lt_l_gimsfault",
+      "title": "단층",
+      "abstract": "단층"
+    },
+    {
+      "name": "lt_l_gimspoten",
+      "title": "지하수등수위선",
+      "abstract": "지하수등수위선"
+    },
+    {
+      "name": "lt_c_aisacmc",
+      "title": "공중전투기동훈련장",
+      "abstract": "공중전투기동훈련장"
+    },
+    {
+      "name": "lt_c_damyuch",
+      "title": "단지유치업종",
+      "abstract": "단지유치업종"
+    },
+    {
+      "name": "lt_p_aishcstrip",
+      "title": "헬기장",
+      "abstract": "헬기장"
+    },
+    {
+      "name": "lt_c_tfismpa",
+      "title": "해양보호구역",
+      "abstract": "해양보호구역"
+    },
+    {
+      "name": "lt_c_damyod",
+      "title": "단지용도지역",
+      "abstract": "단지용도지역"
+    },
+    {
+      "name": "lt_l_gimsdepth",
+      "title": "지하수등수심선",
+      "abstract": "지하수등수심선"
+    },
+    {
+      "name": "lt_c_ub901",
+      "title": "시장정비구역",
+      "abstract": "시장정비구역"
+    },
+    {
+      "name": "lt_c_asitsurston",
+      "title": "자갈함량",
+      "abstract": "자갈함량"
+    },
+    {
+      "name": "lt_p_dgtouristinfo",
+      "title": "관광안내소",
+      "abstract": "관광안내소"
+    },
+    {
+      "name": "lt_c_uf901",
+      "title": "백두대간보호지역",
+      "abstract": "백두대간보호지역"
+    },
+    {
+      "name": "lt_c_asitdeepsoil",
+      "title": "심토토성",
+      "abstract": "심토토성"
+    },
+    {
+      "name": "lt_p_sgisgwchg",
+      "title": "지하수측정망(오염우려지역)",
+      "abstract": "지하수측정망(오염우려지역)"
+    },
+    {
+      "name": "lt_l_aissearchl",
+      "title": "수색비행장비행구역",
+      "abstract": "수색비행장비행구역"
+    },
+    {
+      "name": "lt_p_aissearchp",
+      "title": "수색비행장비행구역",
+      "abstract": "수색비행장비행구역"
+    },
+    {
+      "name": "lt_p_mgprtfc",
+      "title": "아동복지시설",
+      "abstract": "아동복지시설"
+    },
+    {
+      "name": "lt_c_wgisrecomp",
+      "title": "공유수면매립준공",
+      "abstract": "공유수면매립준공"
+    },
+    {
+      "name": "lt_c_upisuq157",
+      "title": "도시계획(보건위생시설)",
+      "abstract": "도시계획(보건위생시설)"
+    },
+    {
+      "name": "lt_p_weissiteme",
+      "title": "수질측정망공단배수지점",
+      "abstract": "수질측정망공단배수지점"
+    },
+    {
+      "name": "lt_l_c5heightbarrier",
+      "title": "높이장애물",
+      "abstract": "높이장애물"
+    },
+    {
+      "name": "lt_c_aismoac",
+      "title": "군작전구역",
+      "abstract": "군작전구역"
+    },
+    {
+      "name": "lt_c_aisadzc",
+      "title": "방공식별구역",
+      "abstract": "방공식별구역"
+    },
+    {
+      "name": "lt_c_uq125",
+      "title": "방재지구",
+      "abstract": "방재지구"
+    },
+    {
+      "name": "lt_p_sgisgolf",
+      "title": "골프장현황도",
+      "abstract": "골프장현황도"
+    },
+    {
+      "name": "lt_c_aisuac",
+      "title": "(UA)초경량비행장치공역",
+      "abstract": "(UA)초경량비행장치공역"
+    },
+    {
+      "name": "lt_l_moctlink",
+      "title": "교통링크",
+      "abstract": "교통링크"
+    },
+    {
+      "name": "lt_c_aisprhc",
+      "title": "비행금지구역",
+      "abstract": "비행금지구역"
+    },
+    {
+      "name": "lt_c_upisuq161",
+      "title": "지구단위계획",
+      "abstract": "지구단위계획"
+    },
+    {
+      "name": "lt_p_mgprtfa",
+      "title": "아동안전지킴이집",
+      "abstract": "아동안전지킴이집"
+    },
+    {
+      "name": "lt_p_weissitemf",
+      "title": "수질측정망도시관류지점",
+      "abstract": "수질측정망도시관류지점"
+    },
+    {
+      "name": "lt_c_ud801",
+      "title": "개발제한구역",
+      "abstract": "개발제한구역"
+    },
+    {
+      "name": "lt_p_b1safetysign",
+      "title": "안전표지(점)",
+      "abstract": "안전표지(점)"
+    },
+    {
+      "name": "lt_c_uq123",
+      "title": "고도지구",
+      "abstract": "고도지구"
+    },
+    {
+      "name": "lt_c_wkmsbsn",
+      "title": "표준권역",
+      "abstract": "표준권역"
+    },
+    {
+      "name": "lt_c_wgisnpgug",
+      "title": "국립자연공원",
+      "abstract": "국립자연공원"
+    },
+    {
+      "name": "lt_c_wgisiegug",
+      "title": "국가산업단지",
+      "abstract": "국가산업단지"
+    },
+    {
+      "name": "lt_c_wgispl2spa",
+      "title": "(2차) 특수연안해역",
+      "abstract": "(2차) 특수연안해역"
+    },
+    {
+      "name": "lt_p_busiincubator",
+      "title": "창업보육센터",
+      "abstract": "창업보육센터"
+    },
+    {
+      "name": "lt_c_uq112",
+      "title": "관리지역",
+      "abstract": "관리지역"
+    },
+    {
+      "name": "lt_c_dhsch",
+      "title": "고등학교학교군",
+      "abstract": "고등학교학교군"
+    },
+    {
+      "name": "lt_p_a1node",
+      "title": "주행경로노드",
+      "abstract": "주행경로노드"
+    },
+    {
+      "name": "lt_l_toisdepcntah",
+      "title": "해안선",
+      "abstract": "해안선"
+    },
+    {
+      "name": "lt_l_gimsdirec",
+      "title": "지하수유동방향",
+      "abstract": "지하수유동방향"
+    },
+    {
+      "name": "lt_c_usfsffb",
+      "title": "소방서관할구역",
+      "abstract": "소방서관할구역"
+    },
+    {
+      "name": "lt_c_uq129",
+      "title": "개발진흥지구",
+      "abstract": "개발진흥지구"
+    },
+    {
+      "name": "lt_c_uq128",
+      "title": "취락지구",
+      "abstract": "취락지구"
+    },
+    {
+      "name": "lt_c_lhblpn",
+      "title": "토지이용계획도",
+      "abstract": "토지이용계획도"
+    },
+    {
+      "name": "lt_c_wgisreplan",
+      "title": "공유수면매립기본계획",
+      "abstract": "공유수면매립기본계획"
+    },
+    {
+      "name": "lt_p_c6postpoint",
+      "title": "지주",
+      "abstract": "지주"
+    },
+    {
+      "name": "lt_p_weissitemb",
+      "title": "수질측정망호소수지점",
+      "abstract": "수질측정망호소수지점"
+    },
+    {
+      "name": "lt_l_aiscorrid_ys",
+      "title": "한강회랑",
+      "abstract": "한강회랑"
+    },
+    {
+      "name": "lt_l_aiscorrid_gj",
+      "title": "한강회랑",
+      "abstract": "한강회랑"
+    },
+    {
+      "name": "lt_p_aiscorrid_ys",
+      "title": "한강회랑",
+      "abstract": "한강회랑"
+    },
+    {
+      "name": "lt_p_aiscorrid_gj",
+      "title": "한강회랑",
+      "abstract": "한강회랑"
+    },
+    {
+      "name": "lt_c_cademd",
+      "title": "(센서스경계)행정동경계",
+      "abstract": "(센서스경계)행정동경계"
+    },
+    {
+      "name": "lt_l_n3a0020000",
+      "title": "도로중심선",
+      "abstract": "도로중심선"
+    },
+    {
+      "name": "dt_d160",
+      "title": "토지소유공간정보",
+      "abstract": "토지소유공간정보"
+    },
+    {
+      "name": "dt_d002",
+      "title": "연속지적도형정보",
+      "abstract": "연속지적도형정보"
+    }
+  ],
+  "data_typename_tests": [
+    {
+      "typename": "LP_PA_CBND_BUBUN",
+      "label": "2DData.LP_PA_CBND_BUBUN",
+      "url": "https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LP_PA_CBND_BUBUN&version=2.0&key=***&domain=localhost&format=json&size=1&page=1&geomFilter=BOX(126.97,37.55,127.0,37.58)",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"data\", \"version\" : \"2.0\", \"operation\" : \"GetFeature\", \"time\" : \"149(ms)\"}, \"status\" : \"OK\", \"record\" : {\"total\" : \"28520\", \"current\" : \"1\"}, \"page\" : {\"total\" : \"28520\", \"current\" : \"1\", \"size\" : \"1\"}, \"result\" : {\"featureCollection\" : {\"type\":\"FeatureCollection\",\"bbox\":[126.97986699187712,37.572414250161756,126.97993355880946,37.5724858581949],\"features\":[{\"type\":\"Feature\",\"geometry\":{\"type\":\"MultiPolygon\",\"coordinates\":[[[[126.97991711403301,37.57248585819",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "data",
+            "version": "2.0",
+            "operation": "GetFeature",
+            "time": "149(ms)"
+          },
+          "status": "OK",
+          "record": {
+            "total": "28520",
+            "current": "1"
+          },
+          "page": {
+            "total": "28520",
+            "current": "1",
+            "size": "1"
+          },
+          "result": {
+            "featureCollection": {
+              "type": "FeatureCollection",
+              "bbox": [
+                126.97986699187712,
+                37.572414250161756,
+                126.97993355880946,
+                37.5724858581949
+              ],
+              "features": [
+                {
+                  "type": "Feature",
+                  "geometry": {
+                    "type": "MultiPolygon",
+                    "coordinates": [
+                      [
+                        [
+                          [
+                            126.97991711403301,
+                            37.5724858581949
+                          ],
+                          [
+                            126.97993229512377,
+                            37.57248166236941
+                          ],
+                          [
+                            126.97993355880945,
+                            37.572417539313015
+                          ],
+                          [
+                            126.97988135279476,
+                            37.57241425016176
+                          ],
+                          [
+                            126.97986699187712,
+                            37.57247891140895
+                          ],
+                          [
+                            126.97991711403301,
+                            37.5724858581949
+                          ]
+                        ]
+                      ]
+                    ]
+                  },
+                  "properties": {
+                    "gosi_year": "2025",
+                    "pnu": "1111012200102110006",
+                    "jibun": "211-6도",
+                    "bonbun": "211",
+                    "bubun": "6도",
+                    "addr": "서울특별시 종로구 청진동 211-6",
+                    "gosi_month": "01",
+                    "jiga": "9698000"
+                  },
+                  "id": "LP_PA_CBND_BUBUN.14"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "accessible": true
+    },
+    {
+      "typename": "LT_C_ADSIDO",
+      "label": "2DData.LT_C_ADSIDO",
+      "url": "https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_C_ADSIDO&version=2.0&key=***&domain=localhost&format=json&size=1&page=1&geomFilter=BOX(126.97,37.55,127.0,37.58)",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"data\", \"version\" : \"2.0\", \"operation\" : \"GetFeature\", \"time\" : \"2(ms)\"}, \"status\" : \"ERROR\", \"error\" : {\"level\" : \"1\", \"code\" : \"INVALID_RANGE\", \"text\" : \"data 파라미터의 값이 유효한 범위를 넘었습니다. 유효한 파라미터 값의 범위 : 데이터목록 참고, 입력한 파라미터 값 : LT_C_ADSIDO\"}}}",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "data",
+            "version": "2.0",
+            "operation": "GetFeature",
+            "time": "2(ms)"
+          },
+          "status": "ERROR",
+          "error": {
+            "level": "1",
+            "code": "INVALID_RANGE",
+            "text": "data 파라미터의 값이 유효한 범위를 넘었습니다. 유효한 파라미터 값의 범위 : 데이터목록 참고, 입력한 파라미터 값 : LT_C_ADSIDO"
+          }
+        }
+      },
+      "accessible": false
+    },
+    {
+      "typename": "LT_C_ADSIGG",
+      "label": "2DData.LT_C_ADSIGG",
+      "url": "https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_C_ADSIGG&version=2.0&key=***&domain=localhost&format=json&size=1&page=1&geomFilter=BOX(126.97,37.55,127.0,37.58)",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"data\", \"version\" : \"2.0\", \"operation\" : \"GetFeature\", \"time\" : \"2(ms)\"}, \"status\" : \"ERROR\", \"error\" : {\"level\" : \"1\", \"code\" : \"INVALID_RANGE\", \"text\" : \"data 파라미터의 값이 유효한 범위를 넘었습니다. 유효한 파라미터 값의 범위 : 데이터목록 참고, 입력한 파라미터 값 : LT_C_ADSIGG\"}}}",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "data",
+            "version": "2.0",
+            "operation": "GetFeature",
+            "time": "2(ms)"
+          },
+          "status": "ERROR",
+          "error": {
+            "level": "1",
+            "code": "INVALID_RANGE",
+            "text": "data 파라미터의 값이 유효한 범위를 넘었습니다. 유효한 파라미터 값의 범위 : 데이터목록 참고, 입력한 파라미터 값 : LT_C_ADSIGG"
+          }
+        }
+      },
+      "accessible": false
+    },
+    {
+      "typename": "LT_C_ADEMD",
+      "label": "2DData.LT_C_ADEMD",
+      "url": "https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_C_ADEMD&version=2.0&key=***&domain=localhost&format=json&size=1&page=1&geomFilter=BOX(126.97,37.55,127.0,37.58)",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"data\", \"version\" : \"2.0\", \"operation\" : \"GetFeature\", \"time\" : \"2(ms)\"}, \"status\" : \"ERROR\", \"error\" : {\"level\" : \"1\", \"code\" : \"INVALID_RANGE\", \"text\" : \"data 파라미터의 값이 유효한 범위를 넘었습니다. 유효한 파라미터 값의 범위 : 데이터목록 참고, 입력한 파라미터 값 : LT_C_ADEMD\"}}}",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "data",
+            "version": "2.0",
+            "operation": "GetFeature",
+            "time": "2(ms)"
+          },
+          "status": "ERROR",
+          "error": {
+            "level": "1",
+            "code": "INVALID_RANGE",
+            "text": "data 파라미터의 값이 유효한 범위를 넘었습니다. 유효한 파라미터 값의 범위 : 데이터목록 참고, 입력한 파라미터 값 : LT_C_ADEMD"
+          }
+        }
+      },
+      "accessible": false
+    },
+    {
+      "typename": "AOT_BUILDING",
+      "label": "2DData.AOT_BUILDING",
+      "url": "https://api.vworld.kr/req/data?service=data&request=GetFeature&data=AOT_BUILDING&version=2.0&key=***&domain=localhost&format=json&size=1&page=1&geomFilter=BOX(126.97,37.55,127.0,37.58)",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"data\", \"version\" : \"2.0\", \"operation\" : \"GetFeature\", \"time\" : \"2(ms)\"}, \"status\" : \"ERROR\", \"error\" : {\"level\" : \"1\", \"code\" : \"INVALID_RANGE\", \"text\" : \"data 파라미터의 값이 유효한 범위를 넘었습니다. 유효한 파라미터 값의 범위 : 데이터목록 참고, 입력한 파라미터 값 : AOT_BUILDING\"}}}",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "data",
+            "version": "2.0",
+            "operation": "GetFeature",
+            "time": "2(ms)"
+          },
+          "status": "ERROR",
+          "error": {
+            "level": "1",
+            "code": "INVALID_RANGE",
+            "text": "data 파라미터의 값이 유효한 범위를 넘었습니다. 유효한 파라미터 값의 범위 : 데이터목록 참고, 입력한 파라미터 값 : AOT_BUILDING"
+          }
+        }
+      },
+      "accessible": false
+    },
+    {
+      "typename": "LT_C_UQ111",
+      "label": "2DData.LT_C_UQ111",
+      "url": "https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_C_UQ111&version=2.0&key=***&domain=localhost&format=json&size=1&page=1&geomFilter=BOX(126.97,37.55,127.0,37.58)",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"data\", \"version\" : \"2.0\", \"operation\" : \"GetFeature\", \"time\" : \"26(ms)\"}, \"status\" : \"OK\", \"record\" : {\"total\" : \"81\", \"current\" : \"1\"}, \"page\" : {\"total\" : \"81\", \"current\" : \"1\", \"size\" : \"1\"}, \"result\" : {\"featureCollection\" : {\"type\":\"FeatureCollection\",\"bbox\":[126.99144072700705,37.57202535197266,126.99666270876529,37.577478040027856],\"features\":[{\"type\":\"Feature\",\"geometry\":{\"type\":\"MultiPolygon\",\"coordinates\":[[[[126.9928875270443,37.577456852642904],[",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "data",
+            "version": "2.0",
+            "operation": "GetFeature",
+            "time": "26(ms)"
+          },
+          "status": "OK",
+          "record": {
+            "total": "81",
+            "current": "1"
+          },
+          "page": {
+            "total": "81",
+            "current": "1",
+            "size": "1"
+          },
+          "result": {
+            "featureCollection": {
+              "type": "FeatureCollection",
+              "bbox": [
+                126.99144072700705,
+                37.57202535197266,
+                126.99666270876529,
+                37.577478040027856
+              ],
+              "features": [
+                {
+                  "type": "Feature",
+                  "geometry": {
+                    "type": "MultiPolygon",
+                    "coordinates": [
+                      [
+                        [
+                          [
+                            126.9928875270443,
+                            37.577456852642904
+                          ],
+                          [
+                            126.99294993821638,
+                            37.57744943305785
+                          ],
+                          [
+                            126.99298472679878,
+                            37.57744537212714
+                          ],
+                          [
+                            126.99316880203003,
+                            37.577420887457905
+                          ],
+                          [
+                            126.99329889058491,
+                            37.57738534364614
+                          ],
+                          [
+                            126.99330621525512,
+                            37.57738292050124
+                          ],
+                          [
+                            126.9934002136396,
+                            37.57734832910749
+                          ],
+                          [
+                            126.99350686877264,
+                            37.57730945881069
+                          ],
+                          [
+                            126.99366275974623,
+                            37.57724298546603
+                          ],
+                          [
+                            126.99390775822224,
+                            37.57713839693773
+                          ],
+                          [
+                            126.99414842008653,
+                            37.57703554653316
+                          ],
+                          [
+                            126.994257407117,
+                            37.576989377707655
+                          ],
+                          [
+                            126.99454675945391,
+                            37.576864887766966
+                          ],
+                          [
+                            126.99512756693845,
+                            37.576614761610394
+                          ],
+                          [
+                            126.99552051323597,
+                            37.576445027270665
+                          ],
+                          [
+                            126.99556058909386,
+                            37.57628323906136
+                          ],
+                          [
+                            126.99559413808218,
+                            37.57619923271852
+                          ],
+                          [
+                            126.99560422473024,
+                            37.57619687263825
+                          ],
+                          [
+                            126.99565643389276,
+                            37.576202524431146
+                          ],
+                          [
+                            126.9957170274085,
+                            37.575968667223115
+                          ],
+                          [
+                            126.99575761890559,
+                            37.57586419074845
+                          ],
+                          [
+                            126.99576114001249,
+                            37.575857911040174
+                          ],
+                          [
+                            126.99576342739202,
+                            37.57584917157688
+                          ],
+                          [
+                            126.99576636425175,
+                            37.57578554401089
+                          ],
+                          [
+                            126.99577474567221,
+                            37.57572847589537
+                          ],
+                          [
+                            126.9957783255665,
+                            37.57569361687791
+                          ],
+                          [
+                            126.99578819557748,
+                            37.575562803035886
+                          ],
+                          [
+                            126.99579743119226,
+                            37.57543756626988
+                          ],
+                          [
+                            126.99580981861563,
+                            37.5753976080889
+                          ],
+                          [
+                            126.99582094913275,
+                            37.57536217280125
+                          ],
+                          [
+                            126.99582862616961,
+                            37.57533716176758
+                          ],
+                          [
+                            126.99584155697255,
+                            37.57529666301644
+                          ],
+                          [
+                            126.99587156121144,
+                            37.57522269340742
+                          ],
+                          [
+                            126.99589834915677,
+                            37.575165896452816
+                          ],
+                          [
+                            126.9959315662634,
+                            37.5751182267965
+                          ],
+                          [
+                            126.99597966070654,
+                            37.575035185071165
+                          ],
+                          [
+                            126.99602138066805,
+                            37.57496718050536
+                          ],
+                          [
+                            126.99616716528014,
+                            37.57476539308993
+                          ],
+                          [
+                            126.9961763815655,
+                            37.5747420128878
+                          ],
+                          [
+                            126.99619462209581,
+                            37.574689360015704
+                          ],
+                          [
+                            126.99623787122026,
+                            37.57444217609396
+                          ],
+                          [
+                            126.99627043547592,
+                            37.57433389688976
+                          ],
+                          [
+                            126.99631266853214,
+                            37.574203453812586
+                          ],
+                          [
+                            126.99635747469381,
+                            37.57402086168066
+                          ],
+                          [
+                            126.99638931554456,
+                            37.57389167048676
+                          ],
+                          [
+                            126.99642295595949,
+                            37.57376553370646
+                          ],
+                          [
+                            126.99642951312462,
+                            37.57372325965952
+                          ],
+                          [
+                            126.99644199168435,
+                            37.573665651060594
+                          ],
+                          [
+                            126.99645819564243,
+                            37.57359118514445
+                          ],
+                          [
+                            126.99648571082218,
+                            37.573478130415026
+                          ],
+                          [
+                            126.99658058249783,
+                            37.57315043626248
+                          ],
+                          [
+                            126.99663035401994,
+                            37.57301049695169
+                          ],
+                          [
+                            126.99664959110314,
+                            37.57294026576796
+                          ],
+                          [
+                            126.99666203886059,
+                            37.57282940877213
+                          ],
+                          [
+                            126.99666270876529,
+                            37.57279810849171
+                          ],
+                          [
+                            126.99664833663353,
+                            37.572735128868395
+                          ],
+                          [
+                            126.9965626318764,
+                            37.5725960758873
+                          ],
+                          [
+                            126.99647740194594,
+                            37.57247073589252
+                          ],
+                          [
+                            126.9964092860825,
+                            37.57237110175266
+                          ],
+                          [
+                            126.9963386226855,
+                            37.572282477529136
+                          ],
+                          [
+                            126.99632501751375,
+                            37.572264961731555
+                          ],
+                          [
+                            126.99627906174476,
+                            37.5722282895035
+                          ],
+                          [
+                            126.9962399425185,
+                            37.57220078961759
+                          ],
+                          [
+                            126.99618651486043,
+                            37.57217702817198
+                          ],
+                          [
+                            126.99613738878284,
+                            37.572152798384685
+                          ],
+                          [
+                            126.99601969982312,
+                            37.572116122763475
+                          ],
+                          [
+                            126.99593600345355,
+                            37.57208967484717
+                          ],
+                          [
+                            126.99589446087334,
+                            37.57207713112697
+                          ],
+                          [
+                            126.99568183401976,
+                            37.57203222459007
+                          ],
+                          [
+                            126.99560006046768,
+                            37.57202793181749
+                          ],
+                          [
+                            126.99554012258803,
+                            37.57202535197266
+                          ],
+                          [
+                            126.99548539071873,
+                            37.572036152030655
+                          ],
+                          [
+                            126.99544974425947,
+                            37.57204301572975
+                          ],
+                          [
+                            126.99542847405203,
+                            37.57204779887903
+                          ],
+                          [
+                            126.99528627240896,
+                            37.57208239839453
+                          ],
+                          [
+                            126.99526341720767,
+                            37.57208964112669
+                          ],
+                          [
+                            126.99525891182363,
+                            37.572091064448394
+                          ],
+                          [
+                            126.99515968122866,
+                            37.572109493353075
+                          ],
+                          [
+                            126.9951279504703,
+                            37.572126574365946
+                          ],
+                          [
+                            126.99510480093397,
+                            37.57213372695264
+                          ],
+                          [
+                            126.99501556572804,
+                            37.57215070568851
+                          ],
+                          [
+                            126.9949542014531,
+                            37.57214842279362
+                          ],
+                          [
+                            126.99485287822569,
+                            37.572148038701414
+                          ],
+                          [
+                            126.99469798108953,
+                            37.57211956765367
+                          ],
+                          [
+                            126.99471471433078,
+                            37.572090682954475
+                          ],
+                          [
+                            126.99470260228398,
+                            37.57208961008049
+                          ],
+                          [
+                            126.99466342527465,
+                            37.57208214763418
+                          ],
+                          [
+                            126.99454378865076,
+                            37.5720615620682
+                          ],
+                          [
+                            126.99453426611699,
+                            37.572089600241725
+                          ],
+                          [
+                            126.99449349285972,
+                            37.57208403872858
+                          ],
+                          [
+                            126.9944470483197,
+                            37.57207942289886
+                          ],
+                          [
+                            126.99436195819764,
+                            37.57207408392435
+                          ],
+                          [
+                            126.99422558889303,
+                            37.57207583250495
+                          ],
+                          [
+                            126.99411845838296,
+                            37.5720789702854
+                          ],
+                          [
+                            126.99409396234749,
+                            37.572079734586886
+                          ],
+                          [
+                            126.99399936237042,
+                            37.5720871527381
+                          ],
+                          [
+                            126.99398614064673,
+                            37.572089566542225
+                          ],
+                          [
+                            126.99398730658214,
+                            37.57208956661664
+                          ],
+                          [
+                            126.99394798007245,
+                            37.572105962076975
+                          ],
+                          [
+                            126.99389359793526,
+                            37.57212551000958
+                          ],
+                          [
+                            126.99380562614111,
+                            37.57218260889313
+                          ],
+                          [
+                            126.99380234308934,
+                            37.57218568104651
+                          ],
+                          [
+                            126.99370308118831,
+                            37.57228241356123
+                          ],
+                          [
+                            126.99364751801245,
+                            37.57233605467392
+                          ],
+                          [
+                            126.99361443821863,
+                            37.57236768613962
+                          ],
+                          [
+                            126.99350051268571,
+                            37.57250157422749
+                          ],
+                          [
+                            126.9933804037231,
+                            37.57265740082397
+                          ],
+                          [
+                            126.99327564601319,
+                            37.57279500138856
+                          ],
+                          [
+                            126.99325102141745,
+                            37.572830129171685
+                          ],
+                          [
+                            126.99321387510331,
+                            37.57288245592171
+                          ],
+                          [
+                            126.99308333589335,
+                            37.57306848257346
+                          ],
+                          [
+                            126.99298657004375,
+                            37.57319633475777
+                          ],
+                          [
+                            126.99290793047625,
+                            37.57329486104074
+                          ],
+                          [
+                            126.99284399692424,
+                            37.57337962126257
+                          ],
+                          [
+                            126.99276205038211,
+                            37.57348807608405
+                          ],
+                          [
+                            126.99273125393881,
+                            37.57354014186075
+                          ],
+                          [
+                            126.99266712474957,
+                            37.57364845378019
+                          ],
+                          [
+                            126.99259228257176,
+                            37.57379086722688
+                          ],
+                          [
+                            126.99258490021168,
+                            37.573805165338655
+                          ],
+                          [
+                            126.99253214986847,
+                            37.57389143988875
+                          ],
+                          [
+                            126.99251086482477,
+                            37.57391950402392
+                          ],
+                          [
+                            126.99245664442283,
+                            37.5739916329245
+                          ],
+                          [
+                            126.99241431119326,
+                            37.57405378878644
+                          ],
+                          [
+                            126.99239011595301,
+                            37.57408881730694
+                          ],
+                          [
+                            126.992382824442,
+                            37.574100196213315
+                          ],
+                          [
+                            126.99229775270871,
+                            37.57420370403666
+                          ],
+                          [
+                            126.99228343095383,
+                            37.57421870435648
+                          ],
+                          [
+                            126.99222509040295,
+                            37.574284381755376
+                          ],
+                          [
+                            126.99219539373935,
+                            37.57431694109605
+                          ],
+                          [
+                            126.99213782241083,
+                            37.57438573592756
+                          ],
+                          [
+                            126.99207693369013,
+                            37.574458422730046
+                          ],
+                          [
+                            126.992046262835,
+                            37.57449514451571
+                          ],
+                          [
+                            126.99199667046501,
+                            37.5745754275041
+                          ],
+                          [
+                            126.9919345553828,
+                            37.57467537800688
+                          ],
+                          [
+                            126.99190344114966,
+                            37.57472557848756
+                          ],
+                          [
+                            126.991870243986,
+                            37.57477560760184
+                          ],
+                          [
+                            126.99185373598327,
+                            37.57480035637145
+                          ],
+                          [
+                            126.9918221678005,
+                            37.57485854854938
+                          ],
+                          [
+                            126.99180644032147,
+                            37.574887414887854
+                          ],
+                          [
+                            126.99176229340519,
+                            37.574960364184214
+                          ],
+                          [
+                            126.99173815243154,
+                            37.575008664111905
+                          ],
+                          [
+                            126.99169746994228,
+                            37.575077198832176
+                          ],
+                          [
+                            126.99166891219934,
+                            37.5751391933827
+                          ],
+                          [
+                            126.99163245073494,
+                            37.57521746810266
+                          ],
+                          [
+                            126.99160736590433,
+                            37.5752967799012
+                          ],
+                          [
+                            126.9915747271951,
+                            37.575400255533054
+                          ],
+                          [
+                            126.99154964225032,
+                            37.57547950424775
+                          ],
+                          [
+                            126.99152102377417,
+                            37.5755703393514
+                          ],
+                          [
+                            126.99148556345227,
+                            37.575693330095774
+                          ],
+                          [
+                            126.99145992237445,
+                            37.57578183187771
+                          ],
+                          [
+                            126.99144840951287,
+                            37.57586661378205
+                          ],
+                          [
+                            126.99144072700705,
+                            37.57592093363794
+                          ],
+                          [
+                            126.99145070208039,
+                            37.5759912565304
+                          ],
+                          [
+                            126.99146940714884,
+                            37.57604686704592
+                          ],
+                          [
+                            126.99150612952837,
+                            37.576137905898314
+                          ],
+                          [
+                            126.99152573009972,
+                            37.576185173339454
+                          ],
+                          [
+                            126.99157115521271,
+                            37.57629716085418
+                          ],
+                          [
+                            126.99161020920502,
+                            37.57639302014726
+                          ],
+                          [
+                            126.99164619644657,
+                            37.576481418997105
+                          ],
+                          [
+                            126.99169993214797,
+                            37.576585613613986
+                          ],
+                          [
+                            126.9917284410104,
+                            37.57664160331235
+                          ],
+                          [
+                            126.99176837362198,
+                            37.57668713348873
+                          ],
+                          [
+                            126.99178071076587,
+                            37.576703676627695
+                          ],
+                          [
+                            126.99178269190138,
+                            37.57670325332723
+                          ],
+                          [
+                            126.99181197249034,
+                            37.57674516064186
+                          ],
+                          [
+                            126.99186595206186,
+                            37.576805044660674
+                          ],
+                          [
+                            126.9918725962298,
+                            37.576812415276954
+                          ],
+                          [
+                            126.99187353544701,
+                            37.57681537960077
+                          ],
+                          [
+                            126.99186048207325,
+                            37.576822072866555
+                          ],
+                          [
+                            126.99189368028325,
+                            37.57685898000301
+                          ],
+                          [
+                            126.99190613256081,
+                            37.576860954179
+                          ],
+                          [
+                            126.99191747600419,
+                            37.576858468378155
+                          ],
+                          [
+                            126.99196426752204,
+                            37.57691606325924
+                          ],
+                          [
+                            126.9920515250834,
+                            37.57701171005083
+                          ],
+                          [
+                            126.9921018603824,
+                            37.57706723289016
+                          ],
+                          [
+                            126.99218369919208,
+                            37.57713540805884
+                          ],
+                          [
+                            126.99225987854153,
+                            37.577198266903686
+                          ],
+                          [
+                            126.99229738017958,
+                            37.57722496608035
+                          ],
+                          [
+                            126.99243474287597,
+                            37.57732405825672
+                          ],
+                          [
+                            126.99254295838534,
+                            37.57739888448314
+                          ],
+                          [
+                            126.99271371978429,
+                            37.577478040027856
+                          ],
+                          [
+                            126.9927452819959,
+                            37.57747425823295
+                          ],
+                          [
+                            126.99281745172085,
+                            37.57746521766648
+                          ],
+                          [
+                            126.9928875270443,
+                            37.577456852642904
+                          ]
+                        ]
+                      ]
+                    ]
+                  },
+                  "properties": {
+                    "uname": "자연녹지지역",
+                    "dyear": "2003",
+                    "dnum": "0002",
+                    "sido_name": "서울특별시",
+                    "sigg_name": "종로구"
+                  },
+                  "id": "LT_C_UQ111.53551"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "accessible": true
+    },
+    {
+      "typename": "LT_C_UQ112",
+      "label": "2DData.LT_C_UQ112",
+      "url": "https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_C_UQ112&version=2.0&key=***&domain=localhost&format=json&size=1&page=1&geomFilter=BOX(126.97,37.55,127.0,37.58)",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"data\", \"version\" : \"2.0\", \"operation\" : \"GetFeature\", \"time\" : \"21(ms)\"}, \"status\" : \"NOT_FOUND\", \"record\" : {\"total\" : \"0\", \"current\" : \"0\"}, \"page\" : {\"total\" : \"1\", \"current\" : \"1\", \"size\" : \"1\"}}}",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "data",
+            "version": "2.0",
+            "operation": "GetFeature",
+            "time": "21(ms)"
+          },
+          "status": "NOT_FOUND",
+          "record": {
+            "total": "0",
+            "current": "0"
+          },
+          "page": {
+            "total": "1",
+            "current": "1",
+            "size": "1"
+          }
+        }
+      },
+      "accessible": true
+    },
+    {
+      "typename": "LT_C_UQ113",
+      "label": "2DData.LT_C_UQ113",
+      "url": "https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_C_UQ113&version=2.0&key=***&domain=localhost&format=json&size=1&page=1&geomFilter=BOX(126.97,37.55,127.0,37.58)",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"data\", \"version\" : \"2.0\", \"operation\" : \"GetFeature\", \"time\" : \"31(ms)\"}, \"status\" : \"NOT_FOUND\", \"record\" : {\"total\" : \"0\", \"current\" : \"0\"}, \"page\" : {\"total\" : \"1\", \"current\" : \"1\", \"size\" : \"1\"}}}",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "data",
+            "version": "2.0",
+            "operation": "GetFeature",
+            "time": "31(ms)"
+          },
+          "status": "NOT_FOUND",
+          "record": {
+            "total": "0",
+            "current": "0"
+          },
+          "page": {
+            "total": "1",
+            "current": "1",
+            "size": "1"
+          }
+        }
+      },
+      "accessible": true
+    },
+    {
+      "typename": "LT_C_UQ114",
+      "label": "2DData.LT_C_UQ114",
+      "url": "https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_C_UQ114&version=2.0&key=***&domain=localhost&format=json&size=1&page=1&geomFilter=BOX(126.97,37.55,127.0,37.58)",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"data\", \"version\" : \"2.0\", \"operation\" : \"GetFeature\", \"time\" : \"23(ms)\"}, \"status\" : \"NOT_FOUND\", \"record\" : {\"total\" : \"0\", \"current\" : \"0\"}, \"page\" : {\"total\" : \"1\", \"current\" : \"1\", \"size\" : \"1\"}}}",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "data",
+            "version": "2.0",
+            "operation": "GetFeature",
+            "time": "23(ms)"
+          },
+          "status": "NOT_FOUND",
+          "record": {
+            "total": "0",
+            "current": "0"
+          },
+          "page": {
+            "total": "1",
+            "current": "1",
+            "size": "1"
+          }
+        }
+      },
+      "accessible": true
+    },
+    {
+      "typename": "LT_C_LHBLBL",
+      "label": "2DData.LT_C_LHBLBL",
+      "url": "https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_C_LHBLBL&version=2.0&key=***&domain=localhost&format=json&size=1&page=1&geomFilter=BOX(126.97,37.55,127.0,37.58)",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"service\" : {\"name\" : \"data\", \"version\" : \"2.0\", \"operation\" : \"GetFeature\", \"time\" : \"2(ms)\"}, \"status\" : \"ERROR\", \"error\" : {\"level\" : \"1\", \"code\" : \"INVALID_RANGE\", \"text\" : \"data 파라미터의 값이 유효한 범위를 넘었습니다. 유효한 파라미터 값의 범위 : 데이터목록 참고, 입력한 파라미터 값 : LT_C_LHBLBL\"}}}",
+      "parsed": {
+        "response": {
+          "service": {
+            "name": "data",
+            "version": "2.0",
+            "operation": "GetFeature",
+            "time": "2(ms)"
+          },
+          "status": "ERROR",
+          "error": {
+            "level": "1",
+            "code": "INVALID_RANGE",
+            "text": "data 파라미터의 값이 유효한 범위를 넘었습니다. 유효한 파라미터 값의 범위 : 데이터목록 참고, 입력한 파라미터 값 : LT_C_LHBLBL"
+          }
+        }
+      },
+      "accessible": false
+    }
+  ],
+  "ned_service_tests": [
+    {
+      "service": "getIndvdLandPriceAttr",
+      "label": "NED.getIndvdLandPriceAttr",
+      "url": "https://api.vworld.kr/ned/data/getIndvdLandPriceAttr?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"indvdLandPrices\" : {\"field\" : [{\"mnnmSlno\" : \"1\", \"pblntfDe\" : \"1990-08-30\", \"stdLandAt\" : \"N\", \"stdrYear\" : \"1990\", \"pnu\" : \"1111017700100010000\", \"lastUpdtDt\" : \"2023-08-10\", \"ldCode\" : \"1111017700\", \"ldCodeNm\" : \"서울특별시 종로구 평동\", \"regstrSeCodeNm\" : \"일반\", \"stdrMt\" : \"01\", \"pblntfPclnd\" : \"900000\", \"regstrSeCode\" : \"1\"}], \"pageNo\" : \"1\", \"resultCode\" : \"\", \"totalCount\" : \"28\", \"numOfRows\" : \"1\", \"resultMsg\" : \"\"}}",
+      "parsed": {
+        "indvdLandPrices": {
+          "field": [
+            {
+              "mnnmSlno": "1",
+              "pblntfDe": "1990-08-30",
+              "stdLandAt": "N",
+              "stdrYear": "1990",
+              "pnu": "1111017700100010000",
+              "lastUpdtDt": "2023-08-10",
+              "ldCode": "1111017700",
+              "ldCodeNm": "서울특별시 종로구 평동",
+              "regstrSeCodeNm": "일반",
+              "stdrMt": "01",
+              "pblntfPclnd": "900000",
+              "regstrSeCode": "1"
+            }
+          ],
+          "pageNo": "1",
+          "resultCode": "",
+          "totalCount": "28",
+          "numOfRows": "1",
+          "resultMsg": ""
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getIndvdHousePriceAttr",
+      "label": "NED.getIndvdHousePriceAttr",
+      "url": "https://api.vworld.kr/ned/data/getIndvdHousePriceAttr?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"resultCode\" : \"URL_TYPE\", \"resultMsg\" : \"잘못된 URL 입니다.\"}}",
+      "parsed": {
+        "response": {
+          "resultCode": "URL_TYPE",
+          "resultMsg": "잘못된 URL 입니다."
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getApartHousePriceAttr",
+      "label": "NED.getApartHousePriceAttr",
+      "url": "https://api.vworld.kr/ned/data/getApartHousePriceAttr?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"resultCode\" : \"URL_TYPE\", \"resultMsg\" : \"잘못된 URL 입니다.\"}}",
+      "parsed": {
+        "response": {
+          "resultCode": "URL_TYPE",
+          "resultMsg": "잘못된 URL 입니다."
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getLandCharacteristics",
+      "label": "NED.getLandCharacteristics",
+      "url": "https://api.vworld.kr/ned/data/getLandCharacteristics?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"landCharacteristicss\" : {\"field\" : [{\"tpgrphHgCodeNm\" : \"완경사\", \"stdrYear\" : \"2013\", \"lndcgrCodeNm\" : \"대\", \"roadSideCodeNm\" : \"세로한면(불)\", \"pblntfPclnd\" : \"3660000\", \"prposArea2Nm\" : \"지정되지않음\", \"tpgrphHgCode\" : \"03\", \"prposArea1Nm\" : \"제2종일반주거지역\", \"ladUseSittnNm\" : \"단독\", \"ladSn\" : \"36394\", \"ladUseSittn\" : \"110\", \"tpgrphFrmCode\" : \"04\", \"lastUpdtDt\" : \"2023-08-03\", \"regstrSeCodeNm\" : \"일반\", \"regstrSeCode\" : \"1\", \"lndpclAr\" : \"59.5\", \"tpgrphFrmCodeNm\" : \"사다리형\", \"ldCode\" : \"1111017700\", \"ldCodeNm\" : \"서",
+      "parsed": {
+        "landCharacteristicss": {
+          "field": [
+            {
+              "tpgrphHgCodeNm": "완경사",
+              "stdrYear": "2013",
+              "lndcgrCodeNm": "대",
+              "roadSideCodeNm": "세로한면(불)",
+              "pblntfPclnd": "3660000",
+              "prposArea2Nm": "지정되지않음",
+              "tpgrphHgCode": "03",
+              "prposArea1Nm": "제2종일반주거지역",
+              "ladUseSittnNm": "단독",
+              "ladSn": "36394",
+              "ladUseSittn": "110",
+              "tpgrphFrmCode": "04",
+              "lastUpdtDt": "2023-08-03",
+              "regstrSeCodeNm": "일반",
+              "regstrSeCode": "1",
+              "lndpclAr": "59.5",
+              "tpgrphFrmCodeNm": "사다리형",
+              "ldCode": "1111017700",
+              "ldCodeNm": "서울특별시 종로구 평동",
+              "prposArea1": "14",
+              "prposArea2": "00",
+              "mnnmSlno": "1",
+              "lndcgrCode": "08",
+              "pnu": "1111017700100010000",
+              "stdrMt": "01",
+              "roadSideCode": "10"
+            }
+          ],
+          "pageNo": "1",
+          "resultCode": "",
+          "totalCount": "6",
+          "numOfRows": "1",
+          "resultMsg": ""
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getLandUsePlanAttr",
+      "label": "NED.getLandUsePlanAttr",
+      "url": "https://api.vworld.kr/ned/data/getLandUsePlanAttr?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"resultCode\" : \"URL_TYPE\", \"resultMsg\" : \"잘못된 URL 입니다.\"}}",
+      "parsed": {
+        "response": {
+          "resultCode": "URL_TYPE",
+          "resultMsg": "잘못된 URL 입니다."
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getRealEstateTradePriceAttr",
+      "label": "NED.getRealEstateTradePriceAttr",
+      "url": "https://api.vworld.kr/ned/data/getRealEstateTradePriceAttr?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"resultCode\" : \"URL_TYPE\", \"resultMsg\" : \"잘못된 URL 입니다.\"}}",
+      "parsed": {
+        "response": {
+          "resultCode": "URL_TYPE",
+          "resultMsg": "잘못된 URL 입니다."
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getBuildingUseService",
+      "label": "NED.getBuildingUseService",
+      "url": "https://api.vworld.kr/ned/data/getBuildingUseService?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"resultCode\" : \"URL_TYPE\", \"resultMsg\" : \"잘못된 URL 입니다.\"}}",
+      "parsed": {
+        "response": {
+          "resultCode": "URL_TYPE",
+          "resultMsg": "잘못된 URL 입니다."
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getBldRgst",
+      "label": "NED.getBldRgst",
+      "url": "https://api.vworld.kr/ned/data/getBldRgst?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"resultCode\" : \"URL_TYPE\", \"resultMsg\" : \"잘못된 URL 입니다.\"}}",
+      "parsed": {
+        "response": {
+          "resultCode": "URL_TYPE",
+          "resultMsg": "잘못된 URL 입니다."
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getBuildingHo",
+      "label": "NED.getBuildingHo",
+      "url": "https://api.vworld.kr/ned/data/getBuildingHo?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"resultCode\" : \"URL_TYPE\", \"resultMsg\" : \"잘못된 URL 입니다.\"}}",
+      "parsed": {
+        "response": {
+          "resultCode": "URL_TYPE",
+          "resultMsg": "잘못된 URL 입니다."
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getBuildingTitle",
+      "label": "NED.getBuildingTitle",
+      "url": "https://api.vworld.kr/ned/data/getBuildingTitle?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"resultCode\" : \"URL_TYPE\", \"resultMsg\" : \"잘못된 URL 입니다.\"}}",
+      "parsed": {
+        "response": {
+          "resultCode": "URL_TYPE",
+          "resultMsg": "잘못된 URL 입니다."
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getLandForestInfo",
+      "label": "NED.getLandForestInfo",
+      "url": "https://api.vworld.kr/ned/data/getLandForestInfo?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"resultCode\" : \"URL_TYPE\", \"resultMsg\" : \"잘못된 URL 입니다.\"}}",
+      "parsed": {
+        "response": {
+          "resultCode": "URL_TYPE",
+          "resultMsg": "잘못된 URL 입니다."
+        }
+      },
+      "accessible": true
+    },
+    {
+      "service": "getLandShapeInfo",
+      "label": "NED.getLandShapeInfo",
+      "url": "https://api.vworld.kr/ned/data/getLandShapeInfo?key=***&domain=localhost&format=json&numOfRows=1&pageNo=1&pnu=1111017700100010000",
+      "status": 200,
+      "ok": true,
+      "body_preview": "{\"response\" : {\"resultCode\" : \"URL_TYPE\", \"resultMsg\" : \"잘못된 URL 입니다.\"}}",
+      "parsed": {
+        "response": {
+          "resultCode": "URL_TYPE",
+          "resultMsg": "잘못된 URL 입니다."
+        }
+      },
+      "accessible": true
+    }
+  ],
+  "summary": {
+    "geocoder_ok": 3,
+    "geocoder_total": 3,
+    "search_ok": 4,
+    "search_total": 4,
+    "wfs_capabilities_ok": true,
+    "wfs_typenames_count": 177,
+    "data_typename_accessible": 5,
+    "data_typename_total": 10,
+    "ned_service_accessible": 12,
+    "ned_service_total": 12
+  }
+}

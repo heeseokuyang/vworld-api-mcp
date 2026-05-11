@@ -9,6 +9,7 @@ v-world 공간정보 오픈플랫폼의 OpenAPI를 [Model Context Protocol](http
 - 🌐 **177개 WFS 레이어**를 단일 도구(`vworld_query_features`)로 통합
 - 🔍 지오코딩(주소↔좌표)·통합 검색(장소·주소·행정구역·도로) 지원
 - 🏠 부동산 분석(공시지가·실거래가·건축물대장·토지이용계획) 지원
+- 🗺️ **NED 12/12 전체 커버리지** — 개별·공동주택가격, 토지특성/형상/임야, 건축물 표제부·호수·용도 지원
 - ⚙️ 4가지 프로필(`lite`/`standard`/`full`/`realestate`)로 토큰 효율 조정
 
 ## 설치
@@ -62,7 +63,7 @@ LOG_LEVEL=info
 }
 ```
 
-## 도구 목록 (v0.1)
+## 도구 목록 (v0.2)
 
 ### Layer 1 — 항상 로드 (6개)
 | 도구 | 용도 |
@@ -74,15 +75,21 @@ LOG_LEVEL=info
 | `vworld_describe_layer` | 레이어 스키마 조회 |
 | `vworld_query_features` | WFS·2D Data 통합 조회 (177 레이어 → 1 도구) |
 
-### Layer 2 — defer-loaded (4개, v0.1)
+### Layer 2 — NED 국가중점데이터 (12개, v0.2 — 12/12 전체 커버리지)
 | 도구 | 용도 |
 |---|---|
 | `vworld_get_land_price` | 개별공시지가 조회 |
+| `vworld_get_house_price` | 개별주택가격 조회 |
+| `vworld_get_apartment_price` | 공동주택가격 조회 |
 | `vworld_get_real_estate_trade` | 부동산 실거래가 조회 |
-| `vworld_get_building_ledger` | 건축물대장 조회 |
+| `vworld_get_land_characteristics` | 토지특성정보 조회 |
 | `vworld_get_land_use_plan` | 토지이용계획 조회 |
-
-> v0.2에서 NED 8개 추가 예정.
+| `vworld_get_building_use` | 용도별건물정보 조회 |
+| `vworld_get_building_ledger` | 건축물대장 조회 |
+| `vworld_get_building_ho` | 건축물 호수 조회 |
+| `vworld_get_building_title` | 건축물 표제부 조회 |
+| `vworld_get_land_forest_info` | 토지·임야정보 조회 |
+| `vworld_get_land_shape_info` | 토지형상정보 조회 |
 
 ## 사용 예시
 
@@ -105,10 +112,10 @@ LOG_LEVEL=info
 
 | 프로필 | 도구 수 | 용도 |
 |---|---|---|
-| `standard` (기본) | 6 always + 4 defer | 균형형 |
-| `full` | 10 모두 always | 모든 도구 즉시 노출 |
+| `standard` (기본) | 6 always + 12 defer | 균형형 |
+| `full` | 18 모두 always | 모든 도구 즉시 노출 |
 | `realestate` | 6 + 4 NED always | 부동산 분석 특화 |
-| `lite` | (v0.2 예정) | lofin 스타일 카탈로그 패턴 |
+| `lite` | (미구현) | lofin 스타일 카탈로그 패턴 |
 
 ## 개발
 

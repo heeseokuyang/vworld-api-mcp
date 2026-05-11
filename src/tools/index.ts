@@ -11,8 +11,16 @@ import { getLandPriceTool } from "./ned/get-land-price.js";
 import { getRealEstateTradeTool } from "./ned/get-real-estate-trade.js";
 import { getBuildingLedgerTool } from "./ned/get-building-ledger.js";
 import { getLandUsePlanTool } from "./ned/get-land-use-plan.js";
+import { getHousePriceTool } from "./ned/get-house-price.js";
+import { getApartmentPriceTool } from "./ned/get-apartment-price.js";
+import { getLandCharacteristicsTool } from "./ned/get-land-characteristics.js";
+import { getBuildingUseTool } from "./ned/get-building-use.js";
+import { getBuildingHoTool } from "./ned/get-building-ho.js";
+import { getBuildingTitleTool } from "./ned/get-building-title.js";
+import { getLandForestInfoTool } from "./ned/get-land-forest-info.js";
+import { getLandShapeInfoTool } from "./ned/get-land-shape-info.js";
 
-// v0.1에서 구현된 도구만 등록 (12 NED 중 4개, lite 프로필 도구는 미구현)
+// v0.2: 12/12 NED full coverage (lite 프로필 도구는 미구현)
 export const TOOL_REGISTRY: Record<string, ToolDefinition> = {
   vworld_geocode: geocodeTool,
   vworld_reverse_geocode: reverseGeocodeTool,
@@ -24,6 +32,14 @@ export const TOOL_REGISTRY: Record<string, ToolDefinition> = {
   vworld_get_real_estate_trade: getRealEstateTradeTool,
   vworld_get_building_ledger: getBuildingLedgerTool,
   vworld_get_land_use_plan: getLandUsePlanTool,
+  vworld_get_house_price: getHousePriceTool,
+  vworld_get_apartment_price: getApartmentPriceTool,
+  vworld_get_land_characteristics: getLandCharacteristicsTool,
+  vworld_get_building_use: getBuildingUseTool,
+  vworld_get_building_ho: getBuildingHoTool,
+  vworld_get_building_title: getBuildingTitleTool,
+  vworld_get_land_forest_info: getLandForestInfoTool,
+  vworld_get_land_shape_info: getLandShapeInfoTool,
 };
 
 export interface CollectedTools {

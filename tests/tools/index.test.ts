@@ -8,7 +8,7 @@ describe("collectTools", () => {
     const names = r.always.map((t) => t.tool.name);
     expect(names).toContain("vworld_geocode");
     expect(names).toContain("vworld_query_features");
-    expect(r.defer).toHaveLength(4); // v0.1: 4개만 구현됨
+    expect(r.defer).toHaveLength(12); // v0.2: 12/12 NED full coverage
   });
 
   it("realestate profile includes 4 NED in always", () => {
@@ -22,7 +22,7 @@ describe("collectTools", () => {
 
   it("full profile includes all implemented tools as always", () => {
     const r = collectTools({ profile: "full" });
-    expect(r.always.length).toBe(10); // 6 Layer 1 + 4 Layer 2 (v0.1)
+    expect(r.always.length).toBe(18); // 6 Layer 1 + 12 Layer 2 (v0.2)
     expect(r.defer).toHaveLength(0);
   });
 

@@ -126,4 +126,84 @@ describe.skipIf(skipAll)("Live v-world API integration", () => {
     );
     expect(r).toBeTruthy();
   }, 15000);
+
+  // 12. NED 개별주택가격
+  it("get_house_price (NED 개별주택가격)", async () => {
+    const { getHousePriceTool } = await import("../../src/tools/ned/get-house-price.js");
+    const r = await getHousePriceTool.handler(
+      { pnu: "1168010100100010000", numOfRows: 1 },
+      { client },
+    );
+    expect(r).toBeTruthy();
+  }, 15000);
+
+  // 13. NED 공동주택가격
+  it("get_apartment_price (NED 공동주택가격)", async () => {
+    const { getApartmentPriceTool } = await import("../../src/tools/ned/get-apartment-price.js");
+    const r = await getApartmentPriceTool.handler(
+      { pnu: "1168010100100010000", numOfRows: 1 },
+      { client },
+    );
+    expect(r).toBeTruthy();
+  }, 15000);
+
+  // 14. NED 토지특성정보
+  it("get_land_characteristics (NED 토지특성정보)", async () => {
+    const { getLandCharacteristicsTool } = await import("../../src/tools/ned/get-land-characteristics.js");
+    const r = await getLandCharacteristicsTool.handler(
+      { pnu: "1111017700100010000", numOfRows: 1 },
+      { client },
+    );
+    expect(r).toBeTruthy();
+  }, 15000);
+
+  // 15. NED 용도별건물정보
+  it("get_building_use (NED 용도별건물정보)", async () => {
+    const { getBuildingUseTool } = await import("../../src/tools/ned/get-building-use.js");
+    const r = await getBuildingUseTool.handler(
+      { pnu: "1111017700100010000", numOfRows: 1 },
+      { client },
+    );
+    expect(r).toBeTruthy();
+  }, 15000);
+
+  // 16. NED 건축물 호수
+  it("get_building_ho (NED 건축물 호수)", async () => {
+    const { getBuildingHoTool } = await import("../../src/tools/ned/get-building-ho.js");
+    const r = await getBuildingHoTool.handler(
+      { pnu: "1111017700100010000", numOfRows: 1 },
+      { client },
+    );
+    expect(r).toBeTruthy();
+  }, 15000);
+
+  // 17. NED 건축물 표제부
+  it("get_building_title (NED 건축물 표제부)", async () => {
+    const { getBuildingTitleTool } = await import("../../src/tools/ned/get-building-title.js");
+    const r = await getBuildingTitleTool.handler(
+      { pnu: "1111017700100010000", numOfRows: 1 },
+      { client },
+    );
+    expect(r).toBeTruthy();
+  }, 15000);
+
+  // 18. NED 토지임야정보
+  it("get_land_forest_info (NED 토지임야정보)", async () => {
+    const { getLandForestInfoTool } = await import("../../src/tools/ned/get-land-forest-info.js");
+    const r = await getLandForestInfoTool.handler(
+      { pnu: "1111017700100010000", numOfRows: 1 },
+      { client },
+    );
+    expect(r).toBeTruthy();
+  }, 15000);
+
+  // 19. NED 토지형상정보
+  it("get_land_shape_info (NED 토지형상정보)", async () => {
+    const { getLandShapeInfoTool } = await import("../../src/tools/ned/get-land-shape-info.js");
+    const r = await getLandShapeInfoTool.handler(
+      { pnu: "1111017700100010000", numOfRows: 1 },
+      { client },
+    );
+    expect(r).toBeTruthy();
+  }, 15000);
 });

@@ -11,12 +11,15 @@ export class VworldApiError extends Error {
 }
 
 const STATUS_MAP: Record<string, number> = {
-  INVALID_KEY: 401,
-  UNAUTHORIZED: 401,
+  PARAM_REQUIRED: 400,
+  INVALID_TYPE: 400,
   INVALID_RANGE: 400,
-  INVALID_PARAMETER: 400,
-  NOT_FOUND: 404,
-  RATE_LIMIT_EXCEEDED: 429,
+  INVALID_KEY: 401,
+  INCORRECT_KEY: 401,
+  UNAVAILABLE_KEY: 503,
+  OVER_REQUEST_LIMIT: 429,
+  SYSTEM_ERROR: 500,
+  UNKNOWN_ERROR: 500,
 };
 
 export function parseVworldError(body: unknown): VworldApiError | null {

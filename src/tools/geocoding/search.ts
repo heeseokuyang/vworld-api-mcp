@@ -4,7 +4,8 @@ import type { ToolDefinition } from "../../server.js";
 
 const tool: Tool = {
   name: "vworld_search",
-  description: "v-world 통합 검색. 장소(PLACE), 주소(ADDRESS), 행정구역(DISTRICT), 도로명(ROAD) 4가지 타입 지원.",
+  description: "v-world 통합 검색. 장소(PLACE), 주소(ADDRESS), 행정구역(DISTRICT), 도로명(ROAD) 4가지 타입 지원. " +
+    "type=ADDRESS·DISTRICT의 경우 category 파라미터 필수.",
   inputSchema: {
     type: "object",
     properties: {
@@ -16,7 +17,10 @@ const tool: Tool = {
       },
       category: {
         type: "string",
-        description: "하위 카테고리 (ADDRESS의 경우 ROAD 또는 PARCEL, DISTRICT의 경우 행정구역 코드 등)",
+        description:
+          "검색 type에 따른 하위 카테고리. type=ADDRESS면 'ROAD' 또는 'PARCEL' 필수. " +
+          "type=DISTRICT면 'L1'(시도)/'L2'(시군구)/'L3'(일반구)/'L4'(읍면동) 필수. " +
+          "type=PLACE면 장소분류코드(선택). type=ROAD면 미사용.",
       },
       size: { type: "number", description: "페이지당 결과 수 (1~1000)", default: 10 },
       page: { type: "number", description: "페이지 번호", default: 1 },
@@ -35,7 +39,12 @@ export const searchTool: ToolDefinition = {
     const page = Number(args.page ?? 1);
 
     const body = await client.requestJson<{
-      response: { status: string; result: { items: unknown[]; total: number } };
+      response: {
+        status: string;
+        record?: { total?: number; current?: number };
+        page?: { total?: number; current?: number; size?: number };
+        result: { items: unknown[]; total?: number };
+      };
     }>(VWORLD_ENDPOINTS.search, {
       service: "search",
       request: "search",
@@ -48,7 +57,7 @@ export const searchTool: ToolDefinition = {
     });
 
     return {
-      total: body.response.result.total,
+      total: body.response.record?.total ?? body.response.result?.total ?? 0,
       items: body.response.result.items,
       query,
       type,

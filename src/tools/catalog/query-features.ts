@@ -6,14 +6,16 @@ import { getCaseStrategy, normalizeForWfs, normalizeForData } from "../../api/ca
 const tool: Tool = {
   name: "vworld_query_features",
   description:
-    "v-world WFS·2D Data 통합 조회. 177개 typename(레이어)을 단일 도구로 처리. typename은 vworld_list_layers로 발견 후 사용.",
+    "v-world WFS·2D Data 통합 조회. 177개 typename(레이어)을 단일 도구로 처리. typename은 vworld_list_layers로 발견 후 사용. " +
+    "⚠️ bbox 영역은 2km² 이하만 허용 (v-world 제한).",
   inputSchema: {
     type: "object",
     properties: {
       layer: { type: "string", description: "WFS typename (예: 'lt_c_adsido', 'LT_C_UQ111')" },
       bbox: {
         type: "string",
-        description: "바운딩 박스 (minLon,minLat,maxLon,maxLat 형식, EPSG:4326)",
+        description: "바운딩 박스 (minLon,minLat,maxLon,maxLat 형식, EPSG:4326). " +
+          "⚠️ v-world 제한: 면적 2km² 이하만 허용 (POLYGON/MULTIPOLYGON/BOX 공통).",
       },
       attr_filter: {
         type: "string",

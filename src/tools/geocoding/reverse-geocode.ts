@@ -31,7 +31,7 @@ export const reverseGeocodeTool: ToolDefinition = {
     const crs = (args.crs as string) || DEFAULT_CRS;
 
     const body = await client.requestJson<{
-      response: { status: string; result: Array<Record<string, unknown>> };
+      response: { status: string; result: unknown };
     }>(VWORLD_ENDPOINTS.geocoder, {
       service: "address",
       request: "GetAddress",
@@ -41,8 +41,17 @@ export const reverseGeocodeTool: ToolDefinition = {
       type,
     });
 
+    const result = body.response.result;
+    const items = Array.isArray(result)
+      ? result
+      : (result != null && typeof result === "object" && "item" in result
+          ? (Array.isArray((result as { item: unknown }).item)
+              ? (result as { item: unknown[] }).item
+              : [(result as { item: unknown }).item])
+          : []);
+
     return {
-      items: body.response.result,
+      items,
       crs,
       type,
     };

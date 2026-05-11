@@ -15,7 +15,8 @@ const tool: Tool = {
       type: {
         type: "string",
         enum: ["ROAD", "PARCEL"],
-        description: "주소 타입. 도로명=ROAD(기본), 지번=PARCEL",
+        description: "주소 타입 (공식상 필수, 미지정 시 ROAD로 폴백). " +
+          "도로명주소 입력 시 'ROAD', 지번주소 입력 시 'PARCEL'.",
         default: "ROAD",
       },
       crs: {

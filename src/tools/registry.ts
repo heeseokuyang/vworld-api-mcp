@@ -5,6 +5,8 @@ export const LAYER_1_TOOLS = [
   "vworld_geocode",
   "vworld_reverse_geocode",
   "vworld_search",
+  "vworld_get_static_map_url",
+  "vworld_get_wms_url",
 ] as const;
 
 export const LAYER_2_TOOLS = [

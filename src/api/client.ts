@@ -18,6 +18,18 @@ export class VworldClient {
     this.limiter = new RateLimiter({ dailyLimit: opts.dailyLimit ?? 30000 });
   }
 
+  buildPublicUrl(base: string, params: Record<string, string | number | undefined>): string {
+    const url = new URL(base);
+    url.searchParams.set("key", this.apiKey);
+    url.searchParams.set("domain", this.domain);
+    for (const [k, v] of Object.entries(params)) {
+      if (v !== undefined && v !== null && v !== "") {
+        url.searchParams.set(k, String(v));
+      }
+    }
+    return url.toString();
+  }
+
   private buildUrl(base: string, params: Record<string, string | number | undefined>): string {
     const url = new URL(base);
     url.searchParams.set("key", this.apiKey);

@@ -19,8 +19,10 @@ import { getBuildingHoTool } from "./ned/get-building-ho.js";
 import { getBuildingTitleTool } from "./ned/get-building-title.js";
 import { getLandForestInfoTool } from "./ned/get-land-forest-info.js";
 import { getLandShapeInfoTool } from "./ned/get-land-shape-info.js";
+import { getStaticMapUrlTool } from "./map/static-map.js";
+import { getWmsUrlTool } from "./map/wms-url.js";
 
-// v0.2: 12/12 NED full coverage (lite 프로필 도구는 미구현)
+// v0.3: 20 tools total (6 Layer1 base + 2 map URL + 12 Layer2 NED)
 export const TOOL_REGISTRY: Record<string, ToolDefinition> = {
   vworld_geocode: geocodeTool,
   vworld_reverse_geocode: reverseGeocodeTool,
@@ -28,6 +30,8 @@ export const TOOL_REGISTRY: Record<string, ToolDefinition> = {
   vworld_list_layers: listLayersTool,
   vworld_describe_layer: describeLayerTool,
   vworld_query_features: queryFeaturesTool,
+  vworld_get_static_map_url: getStaticMapUrlTool,
+  vworld_get_wms_url: getWmsUrlTool,
   vworld_get_land_price: getLandPriceTool,
   vworld_get_real_estate_trade: getRealEstateTradeTool,
   vworld_get_building_ledger: getBuildingLedgerTool,

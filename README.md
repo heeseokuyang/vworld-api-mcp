@@ -63,9 +63,9 @@ LOG_LEVEL=info
 }
 ```
 
-## 도구 목록 (v0.2)
+## 도구 목록 (v0.3)
 
-### Layer 1 — 항상 로드 (6개)
+### Layer 1 — 항상 로드 (8개)
 | 도구 | 용도 |
 |---|---|
 | `vworld_geocode` | 주소→좌표 |
@@ -74,6 +74,8 @@ LOG_LEVEL=info
 | `vworld_list_layers` | 177 WFS 레이어 카탈로그 검색 |
 | `vworld_describe_layer` | 레이어 스키마 조회 |
 | `vworld_query_features` | WFS·2D Data 통합 조회 (177 레이어 → 1 도구) |
+| `vworld_get_static_map_url` | StaticMap PNG 지도 URL 생성 (center+zoom) |
+| `vworld_get_wms_url` | WMS PNG 지도 URL 생성 (영역 bbox 지정) |
 
 ### Layer 2 — NED 국가중점데이터 (12개, v0.2 — 12/12 전체 커버리지)
 | 도구 | 용도 |
@@ -112,9 +114,9 @@ LOG_LEVEL=info
 
 | 프로필 | 도구 수 | 용도 |
 |---|---|---|
-| `standard` (기본) | 6 always + 12 defer | 균형형 |
-| `full` | 18 모두 always | 모든 도구 즉시 노출 |
-| `realestate` | 6 + 4 NED always | 부동산 분석 특화 |
+| `standard` (기본) | 8 always + 12 defer | 균형형 |
+| `full` | 20 모두 always | 모든 도구 즉시 노출 |
+| `realestate` | 8 + 4 NED always | 부동산 분석 특화 |
 | `lite` | (미구현) | lofin 스타일 카탈로그 패턴 |
 
 ## 개발

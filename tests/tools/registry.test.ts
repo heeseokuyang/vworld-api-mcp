@@ -17,7 +17,7 @@ describe("resolveProfile", () => {
     expect(r.defer).toEqual([]);
   });
 
-  it("full profile loads all 18 tools as always", () => {
+  it("full profile loads all 20 tools as always", () => {
     const r = resolveProfile({ profile: "full" });
     expect(r.always).toEqual([...LAYER_1_TOOLS, ...LAYER_2_TOOLS]);
     expect(r.defer).toEqual([]);
@@ -44,9 +44,9 @@ describe("resolveProfile", () => {
     expect(r.defer).toEqual(["vworld_search"]);
   });
 
-  it("ALL_TOOLS contains 18 tools (Layer1=6 + Layer2=12)", () => {
-    expect(ALL_TOOLS.length).toBe(18);
-    expect(LAYER_1_TOOLS.length).toBe(6);
+  it("ALL_TOOLS contains 20 tools (Layer1=8 + Layer2=12)", () => {
+    expect(ALL_TOOLS.length).toBe(20);
+    expect(LAYER_1_TOOLS.length).toBe(8);
     expect(LAYER_2_TOOLS.length).toBe(12);
   });
 });

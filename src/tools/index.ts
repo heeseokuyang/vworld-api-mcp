@@ -1,0 +1,43 @@
+import type { ToolDefinition } from "../server.js";
+import { resolveProfile, type ResolveProfileInput } from "./registry.js";
+
+import { geocodeTool } from "./geocoding/geocode.js";
+import { reverseGeocodeTool } from "./geocoding/reverse-geocode.js";
+import { searchTool } from "./geocoding/search.js";
+import { listLayersTool } from "./catalog/list-layers.js";
+import { describeLayerTool } from "./catalog/describe-layer.js";
+import { queryFeaturesTool } from "./catalog/query-features.js";
+import { getLandPriceTool } from "./ned/get-land-price.js";
+import { getRealEstateTradeTool } from "./ned/get-real-estate-trade.js";
+import { getBuildingLedgerTool } from "./ned/get-building-ledger.js";
+import { getLandUsePlanTool } from "./ned/get-land-use-plan.js";
+
+// v0.1에서 구현된 도구만 등록 (12 NED 중 4개, lite 프로필 도구는 미구현)
+export const TOOL_REGISTRY: Record<string, ToolDefinition> = {
+  vworld_geocode: geocodeTool,
+  vworld_reverse_geocode: reverseGeocodeTool,
+  vworld_search: searchTool,
+  vworld_list_layers: listLayersTool,
+  vworld_describe_layer: describeLayerTool,
+  vworld_query_features: queryFeaturesTool,
+  vworld_get_land_price: getLandPriceTool,
+  vworld_get_real_estate_trade: getRealEstateTradeTool,
+  vworld_get_building_ledger: getBuildingLedgerTool,
+  vworld_get_land_use_plan: getLandUsePlanTool,
+};
+
+export interface CollectedTools {
+  always: ToolDefinition[];
+  defer: ToolDefinition[];
+}
+
+export function collectTools(input: ResolveProfileInput): CollectedTools {
+  const resolved = resolveProfile(input);
+  const always = resolved.always
+    .map((name) => TOOL_REGISTRY[name])
+    .filter((t): t is ToolDefinition => t !== undefined);
+  const defer = resolved.defer
+    .map((name) => TOOL_REGISTRY[name])
+    .filter((t): t is ToolDefinition => t !== undefined);
+  return { always, defer };
+}

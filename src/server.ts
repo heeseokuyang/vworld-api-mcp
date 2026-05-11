@@ -17,7 +17,7 @@ export function createServer(config: Config, tools: ToolDefinition[]): Server {
   const server = new Server(
     {
       name: "vworld-api-mcp",
-      version: "0.1.0",
+      version: "0.3.0",
     },
     {
       capabilities: {

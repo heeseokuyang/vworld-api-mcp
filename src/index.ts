@@ -13,16 +13,16 @@ async function main() {
 
   if (defer.length > 0) {
     console.error(
-      `[vworld-api-mcp] profile=${config.profile}: ${always.length} always-loaded, ${defer.length} defer-loaded (logged but not registered in v0.1)`,
+      `[vworld-api-mcp v0.3.0] profile=${config.profile}: ${always.length} always-loaded, ${defer.length} defer-loaded (marked with [deferred] in description)`,
     );
   } else {
     console.error(
-      `[vworld-api-mcp] profile=${config.profile}: ${always.length} tools loaded`,
+      `[vworld-api-mcp v0.3.0] profile=${config.profile}: ${always.length} tools loaded`,
     );
   }
 
-  // v0.1: defer 도구는 일단 등록하지 않음 (MCP SDK가 defer_loading을 정식 지원하면 v0.2에서 추가)
-  // 임시: defer 도구도 등록만 하되 description에 "[deferred]" 표시
+  // defer 도구는 description에 "[deferred]" prefix 추가하여 LLM이 빈도 인식하도록 표시
+  // (MCP SDK가 defer_loading을 정식 지원하면 향후 분리 가능)
   const allTools = [...always, ...defer.map((t) => ({
     tool: { ...t.tool, description: `[deferred] ${t.tool.description}` },
     handler: t.handler,
